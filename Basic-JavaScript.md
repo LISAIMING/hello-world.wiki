@@ -68,11 +68,18 @@ JavaScript 中使用 / 符号做除法运算。  `myVar = 16 / 2; `
 ## 课时13： Create Decimal Numbers with JavaScript(JavaScript浮点数)
 我们也可以把小数存储到变量中。小数也被称作[浮点数](https://zh.wikipedia.org/wiki/%E6%B5%AE%E7%82%B9%E6%95%B0) 。
 
+## 课时14： Multiply Two Decimals with JavaScript(JavaScript小数乘法运算)
+在 JavaScript 中，你也可以用小数进行计算，就像整数一样。  `var product = 2.0 * 5.0;`
 
+## 课时15： Divide one Decimal by Another with JavaScript(JavaScript小数的除法运算)
+`var quotient = 4.4 / 2.0;`
 
+## 课时16： Finding a Remainder in JavaScript(JavaScript取余运算%)
+在数学中，看一个数是奇数还是偶数，只需要看这个数除以2得到的余数是0还是1。
+`var remainder = 17 % 2`
 
-
-
+## 课时17： Assignment with Plus Equals(JavaScript+=赋值操作)
+`myVar = myVar + 5;`等价于`myVar += 5; `
 
 
 
