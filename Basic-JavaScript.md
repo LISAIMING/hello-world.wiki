@@ -246,34 +246,60 @@ JavaScript中只有字符串类型，没有字符类型。那么如何获取到�
     var myList =[["Chocolate Bar", 15],["banana",8],["meat",3],["milk",4],["rice",10]];
 
 ## 课时46：Write Reusable JavaScript with Functions (Javascrip 函数定义)
+在 JavaScript 中，我们可以把代码的重复部分抽取出来，放到一个函数（functions）中:
+
     function functionName() {
       console.log("Hello World");
     }
-    functionName();
+    functionName();//通过函数名称functionName加上后面的小括号来调用这个函数
 
+## 课时47：Passing Values to Functions with Arguments (Javascrip带参数函数定义)
+函数的参数parameters在函数中充当占位符(也叫形参)的作用，参数可以为一个或多个。调用一个函数时所传入的参数为实参，实参决定着形参真正的值。简单理解：形参即形式、实参即内容。
 
+    function testFun(param1, param2) {
+      console.log(param1, param2);
+    }
+    testFun("Hello", "World");//在函数内部，param1 等于“Hello”，param2 等于“World”。请注意，testFun 函数可以多次调用，每次调用时传递的参数会决定形参的实际值。
 
+## 课时48：Global Scope and Functions (Javascrip函数全局变量定义)
+在 JavaScript 中， 作用域 涉及到变量的作用范围。在函数外定义的变量具有 全局 作用域。这意味着，具有全局作用域的变量可以在代码的任何地方被调用。
 
+这些没有使用var关键字定义的变量，会被自动创建在全局作用域中，形成全局变量。当在代码其他地方无意间定义了一个变量，刚好变量名与全局变量相同，这时会产生意想不到的后果。因此你应该总是使用var关键字来声明你的变量。
 
+    var myGlobal = 10;
+    function fun1() {
+      oopsGlobal = 5;
+    }
+    function fun2() {
+      var output = "";
+      if (typeof myGlobal != "undefined") {
+        output += "myGlobal: " + myGlobal;
+      }
+      if (typeof oopsGlobal != "undefined") {
+        output += " oopsGlobal: " + oopsGlobal;
+      }
+      console.log(output);
+    }
 
+## 课时49：Local Scope and Functions (Javascrip函数局部变量定义)
+在一个函数内声明的变量，以及该函数的参数都是局部变量，意味着它们只在该函数内可见。
 
+    function myTest() {
+      var loc = "foo";
+      console.log(loc);
+    }
+    myTest(); // "foo"
+    console.log(loc); // "undefined"
 
+## 课时50：Global vs Local Scope in Functions (Javascrip函数全局变量与局部变量差异)
+一个程序中有可能具有相同名称的局部变量和全局变量。在这种情况下，局部变量将会优先于全局变量。
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+    var someVar = "Hat";
+    function myFun() {
+      var someVar = "Head";
+      return someVar;
+    }
+函数 myFun 将会返回 "Head"，因为局部变量优先级更高。
 
 
 
