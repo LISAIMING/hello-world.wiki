@@ -42,9 +42,19 @@ var c;`
 
 `c = c + " String!";//'undefined string!'`
 
+## 课时6： Understanding Case Sensitivity in Variables(理解JavaScript变量的大小写敏感性)
+使用 驼峰命名法来书写一个Javascript变量，在**驼峰命名法**中，变量名的第一个单词的首写字母小写，后面的单词的第一个字母大写。
 
+`var thisVariableNameIsTooLong;`
 
+## 课时7： Add Two Numbers with JavaScript(JavaScript加法运算)
+JavaScript 中使用 + 号来让两个数字执行加法运算。  `myVar = 5 + 10;`
 
+## 课时8： Subtract One Number from Another with JavaScript(JavaScript减法运算)
+JavaScript 中使用 - 来做减法运算。  `myVar = 12 - 6;`
+
+## 课时9： Multiply Two Numbers with JavaScript(JavaScript除法运算)
+JavaScript 中使用 / 符号做除法运算。  `myVar = 16 / 2; `
 
 
 
