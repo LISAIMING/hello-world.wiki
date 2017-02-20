@@ -53,14 +53,20 @@ JavaScript 中使用 + 号来让两个数字执行加法运算。  `myVar = 5 + 
 ## 课时8： Subtract One Number from Another with JavaScript(JavaScript减法运算)
 JavaScript 中使用 - 来做减法运算。  `myVar = 12 - 6;`
 
-## 课时9： Multiply Two Numbers with JavaScript(JavaScript除法运算)
+## 课时9： Divide One Number by Another with JavaScript(JavaScript乘法运算)
+JavaScript 使用这个 * 符号来让两个数字相乘。  `myVar = 13 * 13;`
+
+## 课时10： Multiply Two Numbers with JavaScript(JavaScript除法运算)
 JavaScript 中使用 / 符号做除法运算。  `myVar = 16 / 2; `
 
+## 课时11： Increment a Number with JavaScript(JavaScript自增运算++)
+`i++`等效于`i = i + 1;`
 
+## 课时12： Decrement a Number with JavaScript(JavaScript自减运算--)
+`i--`等效于`i = i - 1;`
 
-
-
-
+## 课时13： Create Decimal Numbers with JavaScript(JavaScript浮点数)
+我们也可以把小数存储到变量中。小数也被称作[浮点数](https://zh.wikipedia.org/wiki/%E6%B5%AE%E7%82%B9%E6%95%B0) 。
 
 
 
