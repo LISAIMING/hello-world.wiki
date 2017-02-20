@@ -197,6 +197,144 @@ JavaScript中只有字符串类型，没有字符类型。那么如何获取到�
     myArray = [["apple",1],["apple",2]];
 
 ## 课时38：Access Array Data with Indexes (Javascrip使用索引查找数组中的数据)
+我们可以像操作字符串一样通过数组索引[index]来访问数组中的数据。
+
+    var myArray = [1,2,3];
+
+    var myData = myArray[0];
+
+## 课时39：Modify Array Data With Indexes(Javascrip使用索引修改数组中的数据)
+与字符串的数据不可变不同，数组的数据是可变的，并且可以自由地改变。
+
+    var ourArray = [3,2,1];
+    ourArray[0] = 1; // ourArray等于 [1,2,1]
+
+## 课时40：Access MultiDimensional Arrays With Indexes(Javascrip使用索引操作多维数组)
+    var myArray = [[1,2,3], [4,5,6], [7,8,9], [[10,11,12], 13, 14]];
+
+    var myData = myArray[2][1];//8
+
+## 课时41：Manipulate Arrays With push(Javascrip push()函数追加数组数据)
+.push() 接受把一个或多个参数，并把它“推”入到数组的末尾。
+
+    var myArray = [["John", 23], ["cat", 2]];
+
+    myArray.push(["dog",3]);
+
+## 课时42：Manipulate Arrays With pop(Javascrip pop()函数弹出数组最后数据)
+.pop() 函数用来“抛出”一个数组末尾的值。我们可以把这个“抛出”的值赋给一个变量存储起来。
+
+    var myArray = [["John", 23], ["cat", 2]];
+
+    var removedFromMyArray = myArray.pop();
+
+## 课时43：Manipulate Arrays With shift (Javascrip shift()函数移出数组第一个数据)
+ .shift() 函数移出 myArray 中的第一项，并把“移出”的值赋给 removedFromMyArray:
+
+    var myArray = [["John", 23], ["dog", 3]];
+
+    var removedFromMyArray = myArray.shift();
+
+## 课时44：Manipulate Arrays With unshift (Javascrip shift()函数移出数组第一个数据)
+.unshift() 函数用起来就像 .push() 函数一样, 但不是在数组的末尾添加元素，而是在数组的头部添加元素。
+
+    var myArray = [["John", 23], ["dog", 3]];
+    myArray.shift();
+    myArray.unshift(["paul",35]);
+
+## 课时45：Shopping List(Javascrip 创建购物清单实战案例)
+    var myList =[["Chocolate Bar", 15],["banana",8],["meat",3],["milk",4],["rice",10]];
+
+## 课时46：Write Reusable JavaScript with Functions (Javascrip 函数定义)
+    function functionName() {
+      console.log("Hello World");
+    }
+    functionName();
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
