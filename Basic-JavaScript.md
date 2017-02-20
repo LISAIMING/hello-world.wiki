@@ -1,8 +1,8 @@
 ##  课时1： Comment your JavaScript Code(JavaScript注释语句操作)
-`// This is an in-line comment.`
+    // This is an in-line comment.
  
-`/* This is a
-multi-line comment */`
+    /* This is a
+    multi-line comment */
 
 ##  课时2： Declare JavaScript Variables(声明JavaScript变量)
 在计算机科学中, data(数据)就是一切，因为它对于计算机的意义重大。JavaScript提供七种不同的data types(数据类型)，它们是**undefined（未定义）, null（空）, boolean（布尔型）, string（字符串）, symbol(符号), number（数字）, and object（对象）**。
@@ -16,15 +16,14 @@ Variables 非常类似于你在数学中使用的x,y变量, 这意味着它们�
 通过在变量的前面使用关键字var，我们告诉 JavaScript 来创建或者 declare（声明）一个变量,就像这样：
 `var ourName;`
 
-Variable （变量）的名字可以由数字、字母、$ 或者 _组成，但是不能包含空格或者以数字为首。
+Variable（变量)的名字可以由数字、字母、$ 或者 _组成，但是不能包含空格或者以数字为首。
 
 ##  课时3： Storing Values with the Equal Operator(JavaScript使用=为变量赋值)
 在JavaScript中，你可以通过assignment(分配)操作符把一个值存储到变量中。
 
 赋值过程是从右到左进行的。所有 = 操作符右边的值都会被赋到左边的变量。
-
-`myVar = 5;
- myNum = myVar;`
+    myVar = 5;
+    myNum = myVar;
 
 ##  课时4： Initializing Variables with the Equal Operator(JavaScript 使用=为变量赋初始值)
 `var myVar = 0;`
@@ -32,15 +31,13 @@ Variable （变量）的名字可以由数字、字母、$ 或者 _组成，但�
 ##  课时5： Understanding Uninitialized Variables(理解JavaScript未定义变量)
 当 JavaScript 中的变量被声明的时候，**程序内部会给它一个初始值 undefined**。当你对一个值为 undefined 的变量进行运算操作的时候，算出来的结果将会是 NaN，**NaN 的意思是 "Not a Number"**。当你用一个没有定义的变量来做字符串连接操作的时候，它会如实的输出"undefined"。
 
-`var a;
-var b;
-var c;`
+    var a;
+    var b;
+    var c;
 
-`a = a + 1;//NAN`
-
-`b = b + 5;//NAN`
-
-`c = c + " String!";//'undefined string!'`
+    a = a + 1;//NAN
+    b = b + 5;//NAN
+    c = c + " String!";//'undefined string!'
 
 ## 课时6： Understanding Case Sensitivity in Variables(理解JavaScript变量的大小写敏感性)
 使用 驼峰命名法来书写一个Javascript变量，在**驼峰命名法**中，变量名的第一个单词的首写字母小写，后面的单词的第一个字母大写。
