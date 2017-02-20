@@ -91,7 +91,13 @@ JavaScript 中使用 / 符号做除法运算。  `myVar = 16 / 2; `
 从Celsius摄氏度转换为Fahrenheit华氏度的算法是：摄氏度的温度乘于9除于5，再加上32。
 
 创建一个变量 fahrenheit，然后计算出摄氏度对应的华氏度。
-
+    
+    function convert(celsius) {    
+      var fahrenheit = celsius*9/5+32;  
+        return fahrenheit;
+    }
+    
+    convert(30);
  
 
 
