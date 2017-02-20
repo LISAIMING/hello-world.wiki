@@ -99,40 +99,69 @@ JavaScript 中使用 / 符号做除法运算。  `myVar = 16 / 2; `
     
     convert(30);
  
+## 课时22： Declare String Variables(JavaScript声明字符串变量)
+字符串是用单或双引号包裹起来的一连串的零个或多个字符。   `var myName = "your name";`
 
+## 课时23： Escaping Literal Quotes in Strings(JavaScript转义字符串中的引号)
+`var sampleStr = "Alan said, \"Peter is learning JavaScript\".";`
 
+这标志着提醒 JavaScript 单引号或双引号并不是字符串的结尾，而是出现在字符串内的字符。所以，如果你要打印字符串到控制台，你将得到：
 
+Alan said, "Peter is learning JavaScript".
 
+## 课时24： Quoting Strings with Single Quotes(JavaScript使用单引号引用字符串)
+当我们需要在字符串中使用与开头结尾相同的引号时，我们需要对引号进行转义。如果你有很多双引号的字符串，使用转义字符可能导致难以阅读。这时候可以使用单引号。
 
+'This string has "double quotes" in it. And "probably" lots of them.'
 
+## 课时25： Escape Sequences in Strings(JavaScript转义字符串中的特殊符号)
+\\     \t    \b     \r    \n
 
+反斜杠 制表符 退格符 回车符 换行符
 
+## 课时26： Concatenating Strings with Plus Operator(JavaScript字符串连接方式)
+在 JavaScript 中，当 + 操作符与 字符串 一起使用的时候，它被称作 连接 操作符。你可以通过和其他字符串连接 来创建一个新的字符串。
+当心空格。连接操作不会添加两个字符串之外的空格，所以想加上空格的话，你需要自己在字符串里面添加。
 
+`var myStr = "This is the start. " +"This is the end.";`
 
+## 课时27： Concatenating Strings with the Plus Equals Operator (JavaScript+=连接字符串操作)
+我们还可以使用 += 运算符来 连接 字符串到现有字符串的结尾。
+    
+    var myStr = "This is the first sentence. " ;
+    myStr += "This is the second sentence." ;
 
+## 课时28： Constructing Strings with Variables  (JavaScript使用变量连接字符串)
+通过使用连接运算符 + ，你可以插入一个或多个变量来组成一个字符串。
 
+    var myName = "lily";
+    var myStr = "My name is " + myName + " and I am swell!";
 
+## 课时29： Appending Variables to Strings  (JavaScript 追加变量到字符串上)
+我们不仅可以创建出多行的字符串，还可以使用加等号(+=)运算符来追加变量到字符串上。
 
+    var someAdjective;
+    var myStr = "Learning to code is ";
+    someAdjective = "wonderful";
+    myStr += someAdjective;
 
+## 课时30： Find the Length of a String  (JavaScript 获取字符串的长度)
+    "Alan Peter".length; // 10
+    var firstName = "Charles";//firstName.length=7
+  
+## 课时31： Use Bracket Notation to Find the First Character in a String (JavaScript 使用中括号获取字符串中的第一个字符)
+[]叫中括号，{}叫大括号，()叫小括号。
 
+JavaScript中只有字符串类型，没有字符类型。那么如何获取到字符串中的某个字符呢？
 
+我们通过[索引] 来获得对应的字符。
 
+大多数现代编程语言，如JavaScript，不同于人类从1开始计数。它们是从0开始计数，这被称为基于零的索引。
 
+使用[索引]来得到变量 lastName 中的第一个字符，并赋给变量 firstLetterOfLastName:
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+    var lastName = "Lovelace";
+    var firstLetterOfLastName = lastName[0];
 
 
 
