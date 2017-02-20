@@ -163,29 +163,40 @@ JavaScript中只有字符串类型，没有字符类型。那么如何获取到�
     var lastName = "Lovelace";
     var firstLetterOfLastName = lastName[0];
 
+## 课时32： Understand String Immutability (理解JavaScript字符串的不可变性)
+在 JavaScript 中，字符串 的值是 不可变的，这意味着一旦字符串被创建就不能被改变。
 
+    var myStr = "Bob";
+    myStr = "Job";
 
+## 课时33： Use Bracket Notation to Find the Nth Character in a String(JavaScript 使用中括号索引查找字符串中的第N个字符)
+使用[索引]，把 lastName 变量的第三个字符赋值给 thirdLetterOfLastName:
 
+    var lastName = "Lovelace";
 
+    var thirdLetterOfLastName = lastName[2];
 
+## 课时34： Use Bracket Notation to Find the Last Character in a String(JavaScript 使用中括号索引查找字符串中的最后一个字符)
+使用 [索引] 来取得 lastName 变量中的最后一个字符:
 
+    var lastName = "Lovelace";
 
+    var lastLetterOfLastName = lastName[lastName.length - 1];
 
+## 课时35：Word Blanks (Javascript 字符串操作综合训练)
+    var result = "dog " + "big " +"ran "+"quickly ";
+    result += "cat " + "little " +"hit "+"slowly ";
 
+## 课时36：Store Multiple Values in one Variable using JavaScript Arrays (Javascript 数组操作)
+使用数组，我们可以在一个地方存储多个数据。
 
+    var myArray = [];
+    myArray = ["string",3];
 
+## 课时37：Nest one Array within Another Array (Javascript多维数组操作)
+    myArray = [["apple",1],["apple",2]];
 
-
-
-
-
-
-
-
-
-
-
-
+## 课时38：Access Array Data with Indexes (Javascrip使用索引查找数组中的数据)
 
 
 
