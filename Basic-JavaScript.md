@@ -493,6 +493,273 @@ If 语句用于在代码中做条件判断。关键字 if 告诉 JavaScript 在�
       statementN
     }
 
+## 课时71：Golf Code(Javascrip逻辑运算综合实战)
+    function golfScore(par, strokes) {
+      if(strokes==1){
+        return "Hole-in-one!";
+      }else if(strokes<=par-2){
+        return "Eagle";
+      }else if(strokes==par-1){
+        return "Birdie";
+      }else if(strokes==par){
+        return "Par";
+      }else if(strokes==par + 1){
+        return "Bogey";
+      }else if(strokes==par + 2){
+        return "Double Bogey";
+      }else if(strokes>= par + 3){
+        return "Go Home!";
+      }
+    }
+    golfScore(5, 4);
+
+## 课时72：Selecting from many options with Switch Statements(Javascrip使用switch语句进行多选项选择)
+如果你有非常多的选项需要选择，可以使用switch语句。根据不同的参数值会匹配上不同的case分支，语句会从第一个匹配的case分支开始执行，直到碰到break就结束。
+
+测试case 值使用严格等于，break关键字告诉javascript停止执行语句。如果没有break关键字，下一个语句会继续执行。
+
+    function caseInSwitch(val) {
+      var answer = "";
+     switch(val){
+       case 1:
+         answer= "alpha";
+         break;
+       case 2:
+         answer= "beta";
+         break;
+       case 3:
+         answer= "gamma";
+         break;
+       case 4:
+         answer= "delta";
+         break;
+     }
+      return answer;  
+    }
+
+    caseInSwitch(1);
+
+## 课时73：Adding a default option in Switch statements(Javascrip在switch语句中添加default语句)
+在switch 语句中你可能无法用case来指定所有情况，这时你可以添加default语句。当再也找不到case匹配的时候default语句会执行，非常类似于if/else组合中的else语句。
+
+default语句应该是最后一个case。
+
+    function switchOfStuff(val) {
+     var answer = "";
+    switch(val){
+      case "a":
+        answer="apple";
+        break;
+      case "b":
+        answer="bird";
+        break;
+      case "c":
+        answer="cat";
+        break;
+      default:
+        answer="stuff";
+    }
+    return answer;
+    }
+    switchOfStuff(1);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
