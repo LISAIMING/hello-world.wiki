@@ -301,18 +301,34 @@ JavaScript中只有字符串类型，没有字符类型。那么如何获取到�
     }
 函数 myFun 将会返回 "Head"，因为局部变量优先级更高。
 
+## 课时51：Return a Value from a Function with Return(Javascrip函数使用return返回值)
+我们可以把数据通过函数的参数来传入函数，也可以使用return语句把数据从一个函数中传出来。
 
+    function plusThree(num) {
+      return num + 3;
+    }
+    var answer = plusThree(5); // 8
 
+## 课时52：Assignment with a Returned Value (Javascrip函数使用返回值进行赋值)
+    var processed = 0;
+    function process(num) {
+      return (num + 3) / 5;
+    }
+    processed = process(7);
 
+## 课时53：Stand in Line (Javascrip 队列)
+在计算机科学中队列（queue）是一个抽象的数据结构，队列中的条目都是有秩序的。新的条目会被加到队列的末尾，旧的条目会从队列的头部被移出。
 
+    function queue(arr, item) {
+      arr.push(item);  
+      return arr.shift();
+    }
+    var testArr = [1,2,3,4,5];
+    console.log("Before: " + JSON.stringify(testArr));
+    console.log(queue(testArr, 10)  ); 
+    console.log("After: " + JSON.stringify(testArr));
 
-
-
-
-
-
-
-
+## 课时55：Stand in Line (Javascrip 队列)
 
 
 
