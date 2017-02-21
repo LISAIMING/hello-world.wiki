@@ -328,72 +328,170 @@ JavaScript中只有字符串类型，没有字符类型。那么如何获取到�
     console.log(queue(testArr, 10)  ); 
     console.log("After: " + JSON.stringify(testArr));
 
-## 课时55：Stand in Line (Javascrip 队列)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+## 课时55：Understanding Boolean Values(Javascrip布尔boolean数据类型)
+布尔值要么是true 要么是false。Boolean 值绝不会写作被引号包裹起来的形式。字符串 的 "true" 和 "false" 不是布尔值，在 JavaScript 中也没有特殊含义。
+
+    function welcomeToBooleans() {
+    return true; // Change this line
+    }
+
+## 课时56：Use Conditional Logic with If Statements(Javascrip if语句)
+If 语句用于在代码中做条件判断。关键字 if 告诉 JavaScript 在小括号中的条件为真的情况下去执行定义在大括号里面的代码。这种条件被称为 Boolean 条件，因为他们只可能是 true（真）或 false（假）。
+
+当条件的计算结果为 true，程序执行大括号内的语句。当布尔条件的计算结果为 false，大括号内的代码将不会执行。
+
+    function test (myCondition) {
+    if (myCondition) {
+     return "It was true";
+    }
+    return "It was false";
+    }
+    test(true);// returns "It was true"
+    test(false); // returns "It was false"
+
+## 课时57：Comparison with the Equality Operator(Javascrip等于比较运算符==)
+在 JavaScript 中，有很多相互比较的操作。所有这些操作符都返回一个 true 或 false 值。
+
+最基本的运算符是相等运算符：==。相等运算符比较两个值，如果它们是同等，返回 true，如果它们不等，返回 false。
+
+    function equalityTest(myVal) {
+    if (myVal == 10) {
+     return "Equal";
+    }
+    return "Not Equal";
+    }
+
+## 课时58：Comparison with the Strict Equality Operator(Javascrip全等于比较运算符===)
+全等（===）是相对于相等操作符（==）的一种操作符。与相等操作符不同的是全等比较严格，它会同时比较元素的值和 数据类型。
+
+    function testStrict(val) {
+      if (val===7) { 
+        return "Equal";
+      }
+      return "Not Equal";
+    }
+    testStrict(10);
+
+## 课时59：Comparison with the Inequality Operator(Javascrip不等于比较运算符!=)
+    function testNotEqual(val) {
+      if (val!=99) { 
+        return "Not Equal";
+      }
+      return "Equal";
+    }
+    testNotEqual(10);
+
+## 课时60：Comparison with the Strict Inequality Operator(Javascrip不全等于比较运算符!==)
+    function testStrictNotEqual(val) {
+      if (val!==17) {
+        return "Not Equal";
+      }
+      return "Equal";
+    }
+    testStrictNotEqual(10);
+
+## 课时61：Comparison with the Greater Than Operator(Javascrip大于比较运算符>)
+使用大于运算符（>）来比较两个数字。如果大于运算符左边的数字大于右边的数字，将会返回 true。否则，它返回 false。
+
+与相等运算符一样，大于运算符在比较的时候，会转换值的数据类型。
+
+     5 > 3   // true
+     7 > '3' // true
+     2 > 3   // false
+    '1' > 9  // false
+
+## 课时62：Comparison with the Greater Than Or Equal To Operator(Javascrip大于等于比较运算符>=)
+    function testGreaterOrEqual(val) {
+      if (val>=20) {  
+        return "20 or Over";
+      } 
+      if (val>=10) {  
+        return "10 or Over";
+      }
+      return "9 or Under";
+    }
+    testGreaterOrEqual(10);
+
+## 课时63：Comparison with the Less Than Operator(Javascrip小于比较运算符<)
+    2 < 5  // true
+    '3' < 7  // true
+    5 < 5  // false
+    3 < 2  // false
+    '8' < 4  // false
+
+## 课时64：Comparison with the Less Than Or Equal To Operator(Javascrip小于等于比较运算符<=)
+    4 <= 5  // true
+    '7' <= 7  // true
+    5 <= 5  // true
+    3 <= 2  // false
+    '8' <= 4  // false
+
+## 课时65：Comparisons with the Logical And Operator(Javascrip使用逻辑与运算符&&比较数值)
+有时你需要在一次判断中做多个操作。当且仅当运算符的左边和右边都是 true，逻辑与 运算符（&&）才会返回 true。
+
+    function testLogicalAnd(val) {
+      if (val<=50 && val>=25) {
+          return "Yes";
+        } 
+      return "No";
+    }
+    testLogicalAnd(10);
+
+## 课时66：Comparisons with the Logical Or Operator(Javascrip使用逻辑或运算符||比较数值)
+如果任何一个操作数是true，逻辑或 运算符 (||) 返回 true。反之，返回 false。
+
+    function testLogicalOr(val) {
+      if (val<10 || val>20) {
+        return "Outside";
+      }
+      return "Inside";
+    }
+    testLogicalOr(15);
+
+## 课时67：Introducing Else Statements(Javascrip else语句)
+写一个else语句，当条件为假时执行相应的代码。
+
+    function testElse(val) {
+      var result = "";
+      if (val > 5) {
+        result = "Bigger than 5";
+      } 
+     else{
+        result = "5 or Smaller";
+      }
+      return result; 
+    }
+    testElse(4);
+
+## 课时68：Introducing Else Statements(Javascrip else语句)
+如果你有多个条件语句，你可以通过else if语句把 if语句链起来。
+
+    function testElseIf(val) {
+      if (val > 10) {
+        return "Greater than 10";
+      }  
+      else if (val < 5) {
+        return "Smaller than 5";
+      }else{
+        return "Between 5 and 10";
+      }    
+    }
+    testElseIf(7);
+
+## 课时69：Logical Order in If Else Statements(Javascrip if、else if语句中代码的执行顺序)
+在条件判断语句中，代码的执行顺序是从上到下，所以你需要考虑清楚先执行哪一句，后执行哪一句。
+
+## 课时70：Chaining If Else Statements(Javascrip 同时使用if、else if 语句)
+    if (condition1) {
+      statement1
+    } else if (condition2) {
+      statement2
+    } else if (condition3) {
+      statement3
+    . . .
+    } else {
+      statementN
+    }
 
 
 
