@@ -563,21 +563,82 @@ default语句应该是最后一个case。
     }
     switchOfStuff(1);
 
+## 课时74：Multiple Identical Options in Switch Statements(Javascrip switch语句中的多个相同选项判断)
+如果switch语句中的case分支的break 语句漏掉了，后面的 case语句会一直执行直到遇到break。如果你有多个输入值和输出值一样，可以试试下面的switch语句：
 
+    switch(val) {
+      case 1:
+      case 2:
+      case 3:
+        result = "1, 2, or 3";
+        break;
+      case 4:
+        result = "4 alone";
+    }
 
+## 课时75：Replacing If Else Chains with Switch(Javascrip使用switch语句替换串联的if、else if语句)
+    function chainToSwitch(val) {
+      var answer = "";
+      if (val === "bob") {
+        answer = "Marley";
+      } else if (val === 42) {
+        answer = "The Answer";
+      } else if (val === 1) {
+        answer = "There is no #1";
+      } else if (val === 99) {
+        answer = "Missed me by this much!";
+      } else if (val === 7) {
+        answer = "Ate Nine";
+      }
+      return answer;  
+    }
+    chainToSwitch(7);
 
+    function chainToSwitch(val) {
+      var answer = "";
+      switch(val){
+        case "bob":
+          answer = "Marley";
+          break;
+        case 42:
+          answer = "The Answer";
+          break;
+        case 1:
+          answer = "There is no #1";
+          break;
+        case 99:
+          answer = "Missed me by this much!";
+          break;
+        case 7:
+          answer = "Ate Nine";
+          break;
+      }
+      return answer;  
+    }
+    chainToSwitch(7);
 
+## 课时76：Returning Boolean Values from Functions(Javascrip直接在函数中返回boolean值)
+使用 if/else语句来做比较然后返回true或false已经成为大家的共识:
 
+    function isLess(a, b) {
+      if (a < b) {
+        return true;
+      } else {
+        return false;
+      }
+    }
 
+    isLess(10, 15);
 
+因为=== 总是返回 true 或 false，所以我们可以直接返回比较的结果：
 
+    function isLess(a, b) {  
+        return a<b;
+    }
 
+    isLess(10, 15);
 
-
-
-
-
-
+## 课时77：Returning Boolean Values from Functions(Javascrip直接在函数中返回boolean值)
 
 
 
