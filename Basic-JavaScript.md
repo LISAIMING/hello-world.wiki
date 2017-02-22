@@ -905,15 +905,70 @@ for循环也可以逆向迭代，只要我们定义好合适的条件。
 
     multiplyAll([[1,2],[3,4],[5,6,7]]);
 
+## 课时96：Iterate with JavaScript While Loops(Javascrip 循环语句综合实战)
+另一种类型的 JavaScript 循环被称为while循环，因为它规定，当（while）条件为真，循环才会执行，反之不执行。
 
+    var myArray = [];
+    var i=0;
+    while(i<5){
+      myArray.push(i);
+      i++;
+    }
 
+## 课时97：Profile Lookup(Javascrip使用循环语句查找通讯录)
+我们有一个对象数组，里面存储着通讯录。
 
+函数 lookUp 有两个预定义参数：firstName值和prop属性 。
 
+函数将会检查通讯录是否存在一个联系人的firstName属性等于firstName值，还会检查对应联系人是否存在 prop属性。
 
+如果它们都存在，函数返回prop属性对应的值。
 
+如果firstName 值不存在，返回 "No such contact"。
 
+如果prop 属性不存在，返回 "No such property"。
 
+    var contacts = [
+        {
+            "firstName": "Akira",
+            "lastName": "Laine",
+            "number": "0543236543",
+            "likes": ["Pizza", "Coding", "Brownie Points"]
+        },
+        {
+            "firstName": "Harry",
+            "lastName": "Potter",
+            "number": "0994372684",
+            "likes": ["Hogwarts", "Magic", "Hagrid"]
+        },
+        {
+            "firstName": "Sherlock",
+            "lastName": "Holmes",
+            "number": "0487345643",
+            "likes": ["Intriguing Cases", "Violin"]
+        },
+        {
+            "firstName": "Kristian",
+            "lastName": "Vos",
+            "number": "unknown",
+            "likes": ["Javascript", "Gaming", "Foxes"]
+        }
+    ];
 
+    function lookUpProfile(firstName, prop){
+        for(var i=0;i<contacts.length;i++){
+          if(firstName==contacts[i].firstName){
+            if(contacts[i].hasOwnProperty(prop)){
+              return contacts[i][prop];
+            }else{
+              return "No such property";
+            }
+          }
+        }
+      return "No such contact";
+    }
+
+    lookUpProfile("Akira", "likes");
 
 
 
