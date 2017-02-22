@@ -885,11 +885,25 @@ for循环也可以逆向迭代，只要我们定义好合适的条件。
     ourArray.push(i);
     }
 
+## 课时94：Iterate Through an Array with a For Loop(Javascrip使用for循环迭代输出数组)
+    var myArr = [ 2, 3, 4, 5, 6];
+    var total = 0;
+    for (var i = 0; i < myArr.length; i++) {
+      total += myArr[i];
+    }
 
+## 课时95：Nesting For Loops(Javascrip 循环语句综合实战)
+    function multiplyAll(arr) {
+      var product = 1;
+      for(var i=0;i<arr.length;i++){
+        for(var j=0;j<arr[i].length;j++){
+          product*=arr[i][j];
+        }
+      }
+      return product;
+    }
 
-
-
-
+    multiplyAll([[1,2],[3,4],[5,6,7]]);
 
 
 
