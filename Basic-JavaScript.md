@@ -867,14 +867,23 @@ for循环中的三个表达式用分号隔开：
       myArray.push(i);
     }
 
+## 课时92：Iterate Odd Numbers With a For Loop(Javascrip使用for语句循环按奇数顺序迭代)
+for循环可以按照我们指定的顺序来迭代，通过更改我们的 计数器，我们可以按照偶数顺序来迭代。
 
+    var ourArray = [];
+    for (var i = 0; i < 10; i += 2) {
+    ourArray.push(i);
+    }
 
+## 课时93：Count Backwards With a For Loop(Javascrip使用for循环逆向迭代)
+for循环也可以逆向迭代，只要我们定义好合适的条件。
 
+为了能够从后往前两两倒数，我们需要改变我们的 初始化，条件判断 和 计数器。
 
-
-
-
-
+    var ourArray = [];
+    for (var i=10; i > 0; i-=2) {
+    ourArray.push(i);
+    }
 
 
 
