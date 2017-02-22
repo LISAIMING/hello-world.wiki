@@ -672,50 +672,121 @@ default语句应该是最后一个case。
 
     cc(2); cc(3); cc(7); cc('K'); cc('A');
 
+## 课时79：Build JavaScript Objects(Javascrip对象操作)
+对象和数组很相似，数组是通过索引来访问和修改数据，对象是通过属性来访问和修改数据的。
 
+    var cat = {
+    "name": "Whiskers",
+    "legs": 4,
+    "tails": 1,
+    "enemies": ["Water", "Dogs"]
+    };
 
+## 课时80：Accessing Objects Properties with the Dot Operator(Javascrip使用点操作符.读取对象属性)
+有两种方式访问对象属性，一个是点操作符(.)，一个是中括号操作符([])。
 
+当你知道属性的名称的时候，使用点操作符。
 
+这是一个使用点操作符读取对象属性的例子：
 
+    var myObj = {
+    prop1: "val1",
+    prop2: "val2"
+    };
+    var prop1val = myObj.prop1; // val1
+    var prop2val = myObj.prop2; // val2
 
+## 课时81：Accessing Objects Properties with Bracket Notation(Javascrip使用[]读取对象属性)
+这是一个使用中括号操作符([])读取对象属性的例子：
 
+    var myObj = {
+    "Space Name": "Kirk",
+    "More Space": "Spock"
+    };
+    myObj["Space Name"]; // Kirk
+    myObj['More Space']; // Spock
 
+## 课时82：Accessing Objects Properties with Variables(Javascrip使用变量访问对象属性)
+中括号操作符的另一个使用方式是用变量来访问一个属性。当你需要遍历对象的属性列表或查表时，这种方式极为有用。
 
+这有一个使用变量来访问属性的例子：
 
+    var someProp = "propName";
+    var myObj = {
+    propName: "Some Value"
+    }
+    myObj[someProp]; // "Some Value"
 
+当我们通过变量名访问属性的时候，不需要给变量名包裹引号。因为实际上我们使用的是变量的值，而不是变量的名称。
 
+## 课时83：Updating Object Properties(Javascrip使用变量访问对象属性)
+当你创建了一个对象后，你可以用点操作符或中括号操作符来更新对象的属性。
 
+    var ourDog = {
+    "name": "Camper",
+    "legs": 4,
+    "tails": 1,
+    "friends": ["everything!"]
+    };
 
+让我们更改它的名称为 "Happy Camper"，这有两种方式来更新对象的name属性：
 
+    ourDog.name = "Happy Camper";
 
+    ourDog["name"] = "Happy Camper";
 
+## 课时84：Add New Properties to a JavaScript Object(Javascrip给对象添加属性)
+你也可以像更改属性一样给对象添加属性。
 
+看看我们是如何给ourDog添加 "bark"属性：
 
+    ourDog.bark = "bow-wow";
 
+    ourDog["bark"] = "bow-wow";
 
+## 课时85：Delete Properties from a JavaScript Object(Javascrip删除对象属性)
+我们同样可以删除对象的属性，例如：
 
+    delete ourDog.bark;
 
+## 课时86：Using Objects for Lookups(Javascrip使用对象进行查找值)
+对象和字典一样，可以用来存储**键/值对**。如果你的数据跟对象一样，你可以用对象来查找你想要的值，而不是使用switch或if/else语句。当你知道你的输入数据在某个范围时，这种查找方式极为有效。
 
+这是简单的反向字母表：
 
+    var alpha = {
+    1:"Z",
+    2:"Y",
+    3:"X",
+    4:"W",
+    ...
+    24:"C",
+    25:"B",
+    26:"A"
+    };
+    alpha[2]; // "Y"
+    alpha[24]; // "C"
 
+    var value = 2;
+    alpha[value]; // "Y"
 
+## 课时87：Testing Objects for Properties(Javascrip检查对象属性)
+有时检查一个对象属性是否存在是非常有用的，我们可以用.hasOwnProperty(propname)方法来检查对象是否有该属性。如果有返回true，反之返回 false。
 
+    var myObj = {
+      gift: "pony",
+      pet: "kitten",
+      bed: "sleigh"
+    };
 
+    function checkObj(checkProp) {
+      if(myObj.hasOwnProperty(checkProp)){
+        return myObj[checkProp];
+      }  
+      return "Not Found";
+    }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+    checkObj("gift");
 
 
 
