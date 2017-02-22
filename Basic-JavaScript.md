@@ -970,25 +970,80 @@ for循环也可以逆向迭代，只要我们定义好合适的条件。
 
     lookUpProfile("Akira", "likes");
 
+## 课时98：Generate Random Fractions with JavaScript(Javascrip使用random()生成随机小数)
+计算机的行为只有两种：确定性和随机性。当你一步步地闯关来到这里就是确定行为，当你随意点了个链接就来到这里就是随机行为。
 
+而随机数最适合用来创建这种随机行为。
 
+Math.random()用来生成一个在0(包括0)到1(不包括1)之间的随机小数，因此Math.random()可能返回0但绝不会返回1。
 
+    function randomFraction() {
+      return Math.random();
+    }
 
+## 课时99：Generate Random Whole Numbers with JavaScript(Javascrip使用random()生成随机数)
+生成随机小数很棒，但随机数更有用的地方在于生成随机整数。
 
+1、用 Math.random() 生成一个随机小数。
+2、把这个随机小数乘以 20。
+3、用 Math.floor() 向下取整 获得它最近的整数。
 
+记住 Math.random() 永远不会返回 1。同时因为我们是在用 Math.floor() 向下取整，所以最终我们获得的结果不可能有 20。这确保了我们获得了一个在0到19之间的整数。
 
+把操作连缀起来，代码类似于下面：
 
+    Math.floor(Math.random() * 20);
 
+我们先调用 Math.random()，把它的结果乘以20，然后把上一步的结果传给 Math.floor()，最终通过向下取整获得最近的整数。
 
+    var randomNumberBetween0and19 = Math.floor(Math.random() * 20);
 
+    function randomWholeNum() {
+      return Math.floor(Math.random() * 10);
+    }
 
+## 课时100：Generate Random Whole Numbers within a Range(Javascrip使用random()在一个范围内生成随机数)
+我们之前生成的随机数是在0到某个数之间，现在我们要生成的随机数是在两个指定的数之间。
 
+我们需要定义一个最小值和一个最大值。
 
+下面是我们将要使用的方法，仔细看看并尝试理解这行代码到底在干嘛：
 
+    Math.floor(Math.random() * (max - min + 1)) + min
 
+创建一个叫randomRange的函数，参数为myMin和myMax，返回一个在myMin(包括myMin)和myMax(包括myMax)之间的随机数:
 
+    function randomRange(myMin, myMax) {
+    return Math.floor(Math.random() * (myMax - myMin + 1)) + myMin;
+    }
 
+    var myRandom = randomRange(5, 15);
 
+## 课时101：Sift through Text with Regular Expressions(Javascrip使用正则表达式操作字符串)
+Regular expressions 正则表达式被用来根据某种匹配模式来寻找strings中的某些单词。
+
+举例：如果我们想要找到字符串The dog chased the cat中单词 the，我们可以使用下面的正则表达式: /the/gi
+
+我们可以把这个正则表达式分成几段：
+
+/ 是这个正则表达式的头部
+
+the 是我们想要匹配的模式
+
+/ 是这个正则表达式的尾部
+
+g 代表着 global(全局)，意味着返回所有的匹配而不仅仅是第一个。
+
+i 代表着忽略大小写，意思是当我们寻找匹配的字符串的时候忽略掉字母的大小写。
+
+    var testString = "Ada Lovelace and Charles Babbage designed the first computer and the software that would have run on                 it.";
+
+    var expressionToGetSoftware = /software/gi;
+    var softwareCount = testString.match(expressionToGetSoftware).length;
+
+    var expression = /and/gi;  // Change this Line
+
+    var andCount = testString.match(expression).length;
 
 
 
