@@ -788,25 +788,84 @@ default语句应该是最后一个case。
 
     checkObj("gift");
 
+## 课时88：Manipulating Complex Objects(Javascrip检查对象属性)
+JavaScript Object Notation 简称 JSON，它使用JavaScript对象的格式来存储数据。JSON是灵活的，因为它允许 数据结构 是 字符串，数字，布尔值，字符串，和 对象 的任意组合。
 
+这里是一个JSON对象的示例：
 
+    var ourMusic = [
+    {
+    "artist": "Daft Punk",
+    "title": "Homework",
+    "release_year": 1997,
+    "formats": [ 
+    "CD", 
+    "Cassette", 
+    "LP" ],
+    "gold": true
+    }
+    ];
 
+## 课时89：Accessing Nested Objects(Javascrip获取JSON属性值)
+通过串联起来的点操作符或中括号操作符来访问JSON对象的嵌套属性。
 
+    var myStorage = {
+      "car": {
+        "inside": {
+          "glove box": "maps",
+          "passenger seat": "crumbs"
+         },
+        "outside": {
+          "trunk": "jack"
+        }
+      }
+    };
 
+    var gloveBoxContents = myStorage.car.inside["glove box"]; 
 
+## 课时90：Accessing Nested Arrays(Javascrip获取JSON属性值)
+正如我们在前面的例子所见，JSON对象可以嵌套对象和数组。与访问嵌套对象一样，用中括号操作符同样可以访问嵌套数组。
 
+    var myPlants = [
+      { 
+        type: "flowers",
+        list: [
+          "rose",
+          "tulip",
+          "dandelion"
+        ]
+      },
+      {
+        type: "trees",
+        list: [
+          "fir",
+          "pine",
+          "birch"
+        ]
+      }  
+    ];
 
+var secondTree = myPlants[1].list[1];
 
+## 课时91：Iterate with JavaScript For Loops(Javascrip使用for语句循环迭代)
+一个条件语句只能执行一次代码，而一个循环语句可以多次执行代码。
 
+JavaScript 中最常见的循环就是“for循环”。
 
+for循环中的三个表达式用分号隔开：
 
+    for ([初始化]; [条件判断]; [计数器])
 
+初始化语句只会在执行循环开始之前执行一次。它通常用于定义和设置你的循环变量。
 
+条件判断语句会在每一轮循环的开始执行，只要条件判断为 true 就会继续执行循环。当条件为 false的时候，循环将停止执行。这意味着，如果条件在一开始就为 false，这个循环将不会执行。
 
+计数器是在每一轮循环结束时执行，通常用于递增或递减。
 
-
-
-
+    var myArray = [];
+    for (var i = 1; i < 6; i++) {
+      myArray.push(i);
+    }
 
 
 
