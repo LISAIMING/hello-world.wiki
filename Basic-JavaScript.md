@@ -1036,7 +1036,7 @@ g 代表着 global(全局)，意味着返回所有的匹配而不仅仅是第一
 
 i 代表着忽略大小写，意思是当我们寻找匹配的字符串的时候忽略掉字母的大小写。
 
-    var testString = "Ada Lovelace and Charles Babbage designed the first computer and the software that would have run on                 it.";
+    var testString = "Ada Lovelace and Charles Babbage designed the first computer and the software that would have run on it.";
 
     var expressionToGetSoftware = /software/gi;
     var softwareCount = testString.match(expressionToGetSoftware).length;
@@ -1045,19 +1045,44 @@ i 代表着忽略大小写，意思是当我们寻找匹配的字符串的时候
 
     var andCount = testString.match(expression).length;
 
+## 课时102：Find Numbers with Regular Expressions(Javascrip使用正则表达式选取数值)
+我们可以在正则表达式中使用特殊选择器来选取特殊类型的值。
 
+特殊选择器中的一种就是数字选择器\d，意思是被用来获取一个字符串的数字。
 
+在JavaScript中, 数字选择器类似于: /\d/g。
 
+在选择器后面添加一个加号标记(+)，例如：/\d+/g，它允许这个正则表达式匹配一个或更多数字。
 
+    var testString = "There are 3 cats but 4 dogs.";
 
+    var expression = /\d+/g;  // Change this line
 
+    var digitCount = testString.match(expression).length;
 
+## 课时103：Find Whitespace with Regular Expressions(Javascrip使用正则表达式选取空白字符)
+我们也可以使用正则表达式选择器 \s 来选择一个字符串中的空白。
 
+空白字符有 " " (空格符)、\r (回车符)、\n (换行符)、\t (制表符) 和 \f (换页符)。
 
+空白正则表达式类似于：`/\s+/g`
+     
+    var testString = "How many spaces are there in this sentence?";
 
+    var expression = /\s+/g; 
 
+    var spaceCount = testString.match(expression).length;
 
+## 课时104：Invert Regular Expression Matches with JavaScript(Javascrip使用正则表达式选取空白字符)
+你可以用正则表达式选择器的大写版本 来转化任何匹配。
 
+举个例子：\s 匹配任何空白字符，\S 匹配任何非空白字符。
+
+    var testString = "How many non-space characters are there in this sentence?";
+
+    var expression = /\S/g;  
+
+    var nonSpaceCount = testString.match(expression).length;
 
 
 
