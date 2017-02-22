@@ -638,12 +638,39 @@ default语句应该是最后一个case。
 
     isLess(10, 15);
 
-## 课时77：Returning Boolean Values from Functions(Javascrip直接在函数中返回boolean值)
+## 课时77：Return Early Pattern for Functions(Javascrip在函数中使用return跳出函数)
+当代码执行到return语句时，函数返回一个结果就结束运行了，return后面的语句根本不会执行。
 
+## 课时78：Counting Cards(Javascrip条件判断算法综合实战)
+在赌场21点游戏中，玩家可以通过计算牌桌上已经发放的卡牌的高低值来让自己在游戏中保持优势，这就叫**21点算法**:
 
+你需要写一个函数，实现21点算法，它根据参数 card的值来递增或递减变量count，函数返回一个由当前count和 "Bet"(count>0)或"Hold"(count<=0) 拼接的字符串。注意count和"Bet" 或 "Hold"应该用空格分开:
 
+    var count = 0;
+    function cc(card) {
+      switch(card){
+        case 2:
+        case 3:
+        case 4:
+        case 5:
+        case 6:
+          count+=1;
+          break;
+        case 10:
+        case "J":
+        case "Q":
+        case "K":
+        case "A":
+          count-=1;      
+      }
+      if(count>0){
+        return count+" Bet";
+      }else{
+        return count+" Hold";
+      }
+    }
 
-
+    cc(2); cc(3); cc(7); cc('K'); cc('A');
 
 
 
