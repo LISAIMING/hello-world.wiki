@@ -845,7 +845,7 @@ JavaScript Object Notation 简称 JSON，它使用JavaScript对象的格式来�
       }  
     ];
 
-var secondTree = myPlants[1].list[1];
+    var secondTree = myPlants[1].list[1];
 
 ## 课时91：Iterate with JavaScript For Loops(Javascrip使用for语句循环迭代)
 一个条件语句只能执行一次代码，而一个循环语句可以多次执行代码。
