@@ -446,33 +446,33 @@
 
 课时104：Invert Regular Expression Matches with JavaScript(Javascrip使用正则表达式选取空白字符)
 
+### freecodecamp Object Oriented and Functional Programming目录：
 
+课时1：Declare JavaScript Objects as Variables(将JavaScript对象声明为变量)
 
+课时2：Construct JavaScript Objects with Functions(使用构造函数来创建对象)
 
+课时3：Make Instances of Objects with a Constructor Function(使用构造函数创建对象的实例)
 
+课时4：Make Unique Objects by Passing Parameters to our Constructor(构造函数中添加参数)
 
+课时5：Make Object Properties Private(创建私有属性)
 
+课时6：Iterate over Arrays with map(用map方法迭代数组)
 
+课时7：Condense arrays with reduce(用reduce方法迭代数组)
 
+课时8：Filter Arrays with filter(用filter方法迭代数组)
 
+课时9：Sort Arrays with sort(用sort方法排序数组)
 
+课时10：Reverse Arrays with reverse(用reverse方法来翻转数组)
 
+课时11：Concatenate Arrays with concat(用concat方法合并数组)
 
+课时12：Split Strings with split(用split方法分割数组)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+课时13：Join Strings with join (用join方法连接字符串)
 
 
 
