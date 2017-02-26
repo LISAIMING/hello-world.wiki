@@ -200,6 +200,44 @@
 
 课时31：Use Comments to Clarify Code（使用注释标签说明代码）
 
+### freecodecamp jQuery目录：
+
+课时1：Learn how Script Tags and Document Ready Work（开始学习Jquery和准备工作）
+
+课时2：Target HTML Elements with Selectors Using jQuery（jQuery 使用选择器获取HTML元素）
+
+课时3：Target Elements by Class Using jQuery （jQuery使用addClass()方法给元素加class了）
+
+课时4：Target Elements by ID Using jQuery （jQuery根据id属性来获取元素）
+
+课时5：Delete your jQuery Functions （删除没有必要的jQuery函数）
+
+课时6：Target the same element with multiple jQuery Selectors（使用jQuery选取器操作同样元素）
+
+课时7：Remove classes from an element with jQuery （使用jQUery删除HTML元素的class）
+
+课时8：Change the CSS of an Element Using jQuery（使用jQUery改变HTML元素的css样式）
+
+课时9：Disable an Element Using jQuery （使用jQUery设置元素不可用）
+
+课时10：Change Text Inside an Element Using jQuery（jQuery使用text()改变文本内容）
+
+课时11：Remove an Element Using jQuery （使用jQuery删除一个html元素）
+
+课时12：Use appendTo to Move Elements with jQuery（jQuery使用appendTo()移动html元素）
+
+课时13：Clone an Element Using jQuery（jQuery使用clone()方法拷贝元素）
+
+课时14：Target the Parent of an Element Using jQuery（jQuery使用parent()操作父级元素）
+
+课时15：Target the Children of an Element Using jQuery（jQuery使用children()操作子级元素）
+
+课时16：Target a Specific Child of an Element Using jQuery（jQuery使用target:nth-child(n) CSS选择器索引操作元素）
+
+课时17：Target Even Numbered Elements Using jQuery （jQuery使用选择器操作偶数索引元素）
+
+课时18：Use jQuery to Modify the Entire Page（使用jQuery修改整个页面）
+
 ### freecodecamp basic javascript目录：
 
 课时1： Comment your JavaScript Code(JavaScript注释语句操作)
