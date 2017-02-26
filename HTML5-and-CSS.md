@@ -79,7 +79,7 @@ Let's remove the unnecessary elements so we can start building our CatPhotoApp.
       }
     </style>
 
-上面的代码在 <style> 标记中声明了一个叫做 blue-text 的类样式。
+上面的代码在 `<style>` 标记中声明了一个叫做 blue-text 的类样式。
 
 然后在h2元素上应用我们声明的类选择器：
 
