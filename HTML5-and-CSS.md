@@ -26,7 +26,7 @@ P是英文paragraph段落的缩写，经常被用来创建一个段落，就和�
 
 可以通过删除<!--和-->来删除注释。
 
-### 课时5：Uncomment HTML（清楚HTML的注释）
+### 课时6：Comment out HTML （HTML注释语句学习）
 把主标题和段落都注释掉，但把副标题留着：
 
     <!--h1>Hello World</h1-->
@@ -35,13 +35,15 @@ P是英文paragraph段落的缩写，经常被用来创建一个段落，就和�
 
     <!--p>Hello Paragraph</p-->
 
+### 课时7：Fill in the Blank with Placeholder Text（HTML用占位符文本填补空白）
+    <p>Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
 
+### 课时8：Delete HTML Elements（删除HTML标签）
+Our phone doesn't have much vertical space.
 
+Let's remove the unnecessary elements so we can start building our CatPhotoApp.
 
-
-
-
-
+### 课时9：Delete HTML Elements（删除HTML标签）
 
 
 
