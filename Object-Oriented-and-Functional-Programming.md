@@ -1,8 +1,8 @@
-### 课时1：Declare JavaScript Objects as Variables
+### 课时1：Declare JavaScript Objects as Variables(将JavaScript对象声明为变量)
 
-在我们深入 面向对象编程之前 ，让我们先回顾一下Javascript的 对象（Object）
+在我们深入面向对象编程之前 ，让我们先回顾一下Javascript的对象（Object）
 
-任务：给你的 motorBike 对象添加 wheels, engines 和 seats 属性，并且设置他们的数量。
+任务：给你的 motorBike对象添加 wheels, engines 和seats属性，并且设置他们的数量。
 
     var motorBike = {
      "wheels":2,
@@ -10,7 +10,7 @@
       "seats":1
     };
 
-### 课时2：Construct JavaScript Objects with Functions
+### 课时2：Construct JavaScript Objects with Functions(使用构造函数来创建对象)
 除了上一种方法外，我们还可以使用构造函数来创建对象。
 
 构造函数通常使用大写字母开头，以便把自己和其他普通函数区别开。
@@ -39,9 +39,9 @@
       this.seats = 1;
     };
 
-### 课时3：Make Instances of Objects with a Constructor Function
+### 课时3：Make Instances of Objects with a Constructor Function(使用构造函数创建对象的实例)
 
-使用构造函数时，我们通过在它前面使用 new 关键字 来对它进行调用，如下：
+使用构造函数时，我们通过在它前面使用 new 关键字来对它进行调用，如下：
 
     var myCar = new Car();
 
@@ -74,7 +74,7 @@ myCar 现在成为了Car的一个实例（instance），它被构造函数描述
     var myCar = new Car();
     myCar.nickname = "dongdong";
 
-### 课时4：Make Unique Objects by Passing Parameters to our Constructor
+### 课时4：Make Unique Objects by Passing Parameters to our Constructor(构造函数中添加参数)
 
 我们之前写的构造函数很好，但是我们不想总是创建相同的对象，怎么办呢？
 
@@ -110,7 +110,7 @@ myCar 现在成为了Car的一个实例（instance），它被构造函数描述
 
     var myCar = new Car(3,1,1);
 
-### 课时5：Make Object Properties Private
+### 课时5：Make Object Properties Private(创建私有属性)
 
 对象拥有自己的特征，称为属性，对象还有自己的函数，称为方法。
 
@@ -152,9 +152,9 @@ myCar 现在成为了Car的一个实例（instance），它被构造函数描述
     var myCar = new Car();
     var myBike = new Bike();
 
-### 课时6：Iterate over Arrays with map
+### 课时6：Iterate over Arrays with map(用map方法迭代数组)
 
-map 方法可以方便的迭代数组，例子：
+map方法可以方便的迭代数组，例子：
 
     var timesFour = oldArray.map(function(val){
       return val * 4;
@@ -172,7 +172,7 @@ map 方法可以方便的迭代数组，例子：
     });
     // newArray = [4，5，6，7，8];  
 
-### 课时7：Condense arrays with reduce
+### 课时7：Condense arrays with reduce(用reduce方法迭代数组)
 
 数组方法reduce用来迭代一个数组，并且把它累积到一个值中。
 
@@ -196,7 +196,7 @@ reduce方法有一个可选的第二参数，它可以被用来设置累加器�
     }, 0);
     //singleVal = 30;
     
-### 课时8：Filter Arrays with filter
+### 课时8：Filter Arrays with filter(用filter方法迭代数组)
 
 filter方法用来迭代一个数组，并且按给出的条件过滤出符合的元素。
 
@@ -220,7 +220,7 @@ filter方法传入一个回调函数，这个回调函数会携带一个参数�
     });
     //newArray = [1,2,3,4,5]
 
-### 课时9：Sort Arrays with sort
+### 课时9：Sort Arrays with sort(用sort方法排序数组)
 
 使用sort方法，你可以很容易的按字母顺序或数字顺序对数组中的元素进行排序。
 
@@ -245,7 +245,7 @@ sort可以把比较函数作为参数传入。比较函数有返回值，当a小
     });
     //array = [21,12,2,1];
 
-### 课时10：Reverse Arrays with reverse
+### 课时10：Reverse Arrays with reverse(用reverse方法来翻转数组)
 
 你可以使用reverse方法来翻转数组。
 
@@ -261,7 +261,7 @@ sort可以把比较函数作为参数传入。比较函数有返回值，当a小
     newArray = array.reverse();
     //array = [7,6,5,4,3,2,1];
 
-### 课时11：Concatenate Arrays with concat
+### 课时11：Concatenate Arrays with concat(用concat方法合并数组)
 
 concat方法可以用来把两个数组的内容合并到一个数组中。
 
@@ -279,7 +279,7 @@ concat方法的参数应该是一个数组。参数中的数组会拼接在原�
     newArray = oldArray.concat(concatMe);
     //newArray = [1,2,3,4,5,6];
 
-### 课时12：Split Strings with split
+### 课时12：Split Strings with split(用split方法分割数组)
 
 你可以使用split方法按指定分隔符将字符串分割为数组。
 
@@ -296,7 +296,7 @@ concat方法的参数应该是一个数组。参数中的数组会拼接在原�
     array = string.split(' ');
     //array = ["Split","me","into","an","array"];
 
-### 课时13：Join Strings with join 
+### 课时13：Join Strings with join (用join方法连接字符串)
 
 我们还可以使用join方法来把数组转换成字符串，里面的每一个元素可以用你指定的连接符来连接起来，这个连接符就是你要传入的参数。
 
