@@ -186,43 +186,83 @@ i 元素起初一般是让其它元素有斜体(italic)的功能，不过现在�
     </div>
 
 ### 课时19：Create a Bootstrap Headline（使用Bootstrap创建一个头部标题）
+现在，让我们从头开始练习我们的HTML, CSS 和 Bootstrap 技术。
 
+我们将会搭建一个 jQuery playground，它也即将在我们接下来的 jQuery 课程中被投入使用。
 
+    <h3 class="text-primary text-center">jQuery Playground </h3>
 
+### 课时20：House our page within a Bootstrap Container Fluid Div（使用Bootstrap设置一个div容器为响应式的）
+现在让我们确保页面里所有的内容都是响应式的。
 
+让我们将 h3 元素放置于一个class属性为 container-fluid 的 div 元素中。
 
+### 课时21：Create a Bootstrap Row（添加一个Bootstrap行容器）
+现在将要为我们的内联元素创建一个 Bootstrap 行。
 
+在 h3 标签下创建一个 div 元素，并且带有 class 属性 row 。
 
+### 课时22：Split your Bootstrap Row（分割Bootstrap行容器）
+既然我们已经有了一个 Bootstrap 行，让我们来把它分成两栏来放置我们的元素吧。
 
+在你的行内添加两个 div 元素，每个都具有 col-xs-6 class 属性。
 
+### 课时23：Create Bootstrap Wells（添加Bootstrap well容器）
+Bootstrap 有一个 class 属性叫做 well，它的作用是为设定的列创造出一种视觉上的深度感（一种视觉上的效果，动手写代码体会一下）。
 
+在你的每一个class为col-xs-6的div 元素中都嵌入一个带有 well class 属性的 div 元素。
 
+### 课时24：Add Elements within your Bootstrap Wells（在Bootstrap well容器中加按钮）
+现在我们已经在行内的每一列都嵌套了好几层 div 元素了。这已经足够了。现在让我们添加 button 元素吧。
 
+在每一个 well div 元素下放置三个 button 元素。
 
+### 课时25：Apply the Default Bootstrap Button Style（设定Bootstrap按钮的样式）
+Bootstrap 还有一种属于按钮的 class 属性叫做 btn-default 。
 
+为你的每一个 button 元素增加两个 class 属性: btn 和 btn-default 。
 
+### 课时26：Create a Class to Target with jQuery Selectors （通过添加class成为jQuery的选择器）
+并不是每一个 class 属性都是用于 CSS 的。 有些时候我们创建一些 class 只是为了更方便地在jQuery中选中这些元素。
 
+为你的每一个 button 都添加 target class。
 
+### 课时27：Add ID Attributes to Bootstrap Elements（为Bootstrap元素添加ID属性）
+回忆一下，我们除了可以给元素增加 class 属性，还可以给你的每个元素增添一个 id 属性。
 
+每一个指定元素的 id 都是唯一的，并且在每个页面中只能使用一次。
 
+现在给我们每个包含 class well 的 div 元素一个唯一的 id。
 
+记住，你可以像这样赋予一个元素 id：
 
+    <div class="well" id="center-well">
 
+### 课时28：Label Bootstrap Wells（为Bootstrap well添加标签）
+让我们为我们的 wells 都标上它们的 id 吧。
 
+在 left-well 之上，class为 col-xs-6 的 div 元素里面，添加一个文本为 #left-well 的 h4元素。
 
+在 right-well 之上，class为 col-xs-6 的 div 元素里面，添加一个文本为 #right-well 的 h4元素。
 
+### 课时29：Give Each Element a Unique ID（给每一个Bootstrap 按钮添加不同的ID）
+我们也可以使用jQuery并通过每个按钮各自唯一的 id 来标识出它们。
 
+给你的每一个按钮一个唯一的 id ，以 target1 为开始，target6 为结束。
 
+### 课时30：Label Bootstrap Buttons（为Bootstrap按钮添加文本）
+正如我们标注了每个 wells， 我们同样想要标注每一个按钮。
 
+为你的每个 button 元素选择与其 id 选择器相同的文本。
 
+### 课时31：Use Comments to Clarify Code（使用注释标签说明代码）
+当我们开始使用jQuery，我们将修改HTML元素，但是实际上我们并不是直接在 HTML 文本中修改。
 
+我们必须确保让每个人都知道，他们不应该直接修改此页面上这些代码。
 
+记住，你可以在 <!-- 为开始， --> 为结束的地方进行评论注释。(像这样， <!-- 我是一段注释 --> )
 
-
-
-
-
-
+请在你的 HTML 顶部加如下一段注释：Only change code above this line. 。
 
 
 
