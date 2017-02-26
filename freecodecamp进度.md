@@ -474,19 +474,38 @@
 
 课时13：Join Strings with join (用join方法连接字符串)
 
+### freecodecamp Basic Algorithm Scripting目录：
+算法1：Algorithm Reverse a String(翻转字符串算法挑战)
 
+算法2：Factorialize a Number(阶乘算法挑战)
 
+算法3：Check for Palindromes(回文算法挑战)
 
+算法4：Find the Longest Word in a String (寻找最长的单词算法挑战)
 
+算法5：Title Case a Sentence(设置首字母大写算法挑战)
 
+算法6：Return Largest Numbers in Arrays(寻找数组中的最大值算法挑战)
 
+算法7：Confirm the Ending(确认末尾字符算法挑战)
 
+算法8：Repeat a string repeat a string (重复操作算法挑战)
 
+算法9：Truncate a string (字符串截取算法挑战)
 
+算法10：Chunky Monkey(数组分割算法挑战)
 
+算法11：Slasher Flick(数组截断算法挑战)
 
+算法12：Mutations(数组查询算法挑战)
 
+算法13：Falsy Bouncer(删除数组中特定值算法挑战)
 
+算法14：Seek and Destroy(去除数组中任意多个值算法挑战)
+
+算法15：Where do I belong(数组排序并插入值算法挑战)
+
+算法16：Caesars Cipher(位移密码算法挑战)
 
 
 
