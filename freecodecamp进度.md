@@ -136,6 +136,70 @@
 
 课时68：Use RGB to Mix Colors （CSS 使用rgb属性设定混合颜色）
 
+### freecodecamp Responsive Design with Bootstrap目录：
+
+课时1：Use Responsive Design with Bootstrap Fluid Containers（使用Bootstrap设计响应式页面）
+
+课时2：Make Images Mobile Responsive （通过Bootstrap使图片适配手机显示）
+
+课时3：Center Text with Bootstrap （通过Bootstrap使文本居中）
+
+课时4：Create a Bootstrap Button（通过Bootstrap添加一个按钮）
+
+课时5：Create a Block Element Bootstrap Button（添加一个Bootstrap块级元素按钮）
+
+课时6：Taste the Bootstrap Button Color Rainbow（尝试给一个Bootstrap按钮添加颜色）
+
+课时7：Call out Optional Actions with Button Info （Bootstrap按钮多种颜色属性设定）
+
+课时8：Warn your Users of a Dangerous Action（添加一个Bootstrap警告按钮）
+
+课时9：Use the Bootstrap Grid to Put Elements Side By Side（使用Bootstrap做页面布局）
+
+课时10：Ditch Custom CSS for Bootstrap（为Bootstrap定义自定义CSS）
+
+课时11：Use Spans for Inline Elements（使用Bootstrap span标签来创建行内元素）
+
+课时12：Create a Custom Heading（使用Bootstrap设计一个头部导航）
+
+课时13：Add Font Awesome Icons to our Buttons（在按钮上使用Font Awesome图标）
+
+课时14：Add Font Awesome Icons to all of our Buttons（为所有按钮添加Font Awesome图标）
+
+课时15：Responsively Style Radio Buttons （使用Bootstrap 响应式单选按钮）
+
+课时16：Responsively Style Checkboxes （使用Bootstrap 响应式复选框）
+
+课时17：Style Text Inputs as Form Controls （使用Form Controls设置输入框样式）
+
+课时18：Line up Form Elements Responsively with Bootstrap （使用Bootstrap水平排列的表单）
+
+课时19：Create a Bootstrap Headline（使用Bootstrap创建一个头部标题）
+
+课时20：House our page within a Bootstrap Container Fluid Div（使用Bootstrap设置一个div容器为响应式的）
+
+课时21：Create a Bootstrap Row（添加一个Bootstrap行容器）
+
+课时22：Split your Bootstrap Row（分割Bootstrap行容器）
+
+课时23：Create Bootstrap Wells（添加Bootstrap well容器）
+
+课时24：Add Elements within your Bootstrap Wells（在Bootstrap well容器中加按钮）
+
+课时25：Apply the Default Bootstrap Button Style（设定Bootstrap按钮的样式）
+
+课时26：Create a Class to Target with jQuery Selectors （通过添加class成为jQuery的选择器）
+
+课时27：Add ID Attributes to Bootstrap Elements（为Bootstrap元素添加ID属性）
+
+课时28：Label Bootstrap Wells（为Bootstrap well添加标签）
+
+课时29：Give Each Element a Unique ID（给每一个Bootstrap 按钮添加不同的ID）
+
+课时30：Label Bootstrap Buttons（为Bootstrap按钮添加文本）
+
+课时31：Use Comments to Clarify Code（使用注释标签说明代码）
+
 ### freecodecamp basic javascript目录：
 
 课时1： Comment your JavaScript Code(JavaScript注释语句操作)
