@@ -8,71 +8,71 @@
 
 课时4：Uncomment HTML（清楚HTML的注释）
 
-课时6：Comment out HTML （HTML注释语句学习）
+课时5：Comment out HTML （HTML注释语句学习）
 
-课时7：Fill in the Blank with Placeholder Text（HTML用占位符文本填补空白）
+课时6：Fill in the Blank with Placeholder Text（HTML用占位符文本填补空白）
 
-课时8：Delete HTML Elements（删除HTML标签）
+课时7：Delete HTML Elements（删除HTML标签）
 
-课时9：Change the Color of Text（HTML 更换文本的颜色）
+课时8：Change the Color of Text（HTML 更换文本的颜色）
 
-课时10：Use CSS Selectors to Style Elements（使用CSS选择器定义标签）
+课时9：Use CSS Selectors to Style Elements（使用CSS选择器定义标签）
 
-课时11：Use a CSS Class to Style an Element（使用一个CSS Class去给标签定义Style）
+课时10：Use a CSS Class to Style an Element（使用一个CSS Class去给标签定义Style）
 
-课时12：Style Multiple Elements with a CSS Class（使用一个CSS Class去给标签定义Style）
+课时11：Style Multiple Elements with a CSS Class（使用一个CSS Class去给标签定义Style）
 
-课时13：Change the Font Size of an Element（HTML 设置标签的字体大小）
+课时12：Change the Font Size of an Element（HTML 设置标签的字体大小）
 
-课时14：Set the Font Family of an Element（HTML 设置标签的字体样式）
+课时13：Set the Font Family of an Element（HTML 设置标签的字体样式）
 
-课时15：Import a Google Font（引入Google字体）
+课时14：Import a Google Font（引入Google字体）
 
-课时16：Specify How Fonts Should Degrade （HTML 处理多个字体降级）
+课时15：Specify How Fonts Should Degrade （HTML 处理多个字体降级）
 
-课时17：Add Images to your Website（HTML 给页面添加图片）
+课时16：Add Images to your Website（HTML 给页面添加图片）
 
-课时18：Size your Images（HTML 调整网页里图片大小）
+课时17：Size your Images（HTML 调整网页里图片大小）
 
-课时19：Add Borders Around your Elements （HTML 给标签增加边框）
+课时18：Add Borders Around your Elements （HTML 给标签增加边框）
 
-课时20：Add Rounded Corners with a Border Radius（HTML 给标签增加圆角边框）
+课时19：Add Rounded Corners with a Border Radius（HTML 给标签增加圆角边框）
 
-课时21：Make Circular Images with a Border Radius （HTML 给图像设置圆角边框）
+课时20：Make Circular Images with a Border Radius （HTML 给图像设置圆角边框）
 
-课时22：Link to External Pages with Anchor Elements（HTML 设置链接锚元素外部页面）
+课时21：Link to External Pages with Anchor Elements（HTML 设置链接锚元素外部页面）
 
-课时23：Nest an Anchor Element within a Paragraph（HTML 在p标签内设置锚链接）
+课时22：Nest an Anchor Element within a Paragraph（HTML 在p标签内设置锚链接）
 
-课时24：Make Dead Links using the Hash Symbol（HTML 使用#符合设置固定链接）
+课时23：Make Dead Links using the Hash Symbol（HTML 使用#符合设置固定链接）
 
-课时25：Turn an Image into a Link （HTML 为图片设置超链接）
+课时24：Turn an Image into a Link （HTML 为图片设置超链接）
 
-课时26：Add Alt Text to an Image for Accessibility（HTML 为图片设置超链接）
+课时25：Add Alt Text to an Image for Accessibility（HTML 为图片设置超链接）
 
-课时27：Create a Bulleted Unordered List（HTML 创建项目符号无序列表）
+课时26：Create a Bulleted Unordered List（HTML 创建项目符号无序列表）
 
-课时28：Create an Ordered List（HTML 创建有序列表）
+课时27：Create an Ordered List（HTML 创建有序列表）
 
-课时29：Create a Text Field（HTML 创建文本输入框）
+课时28：Create a Text Field（HTML 创建文本输入框）
 
-课时30：Add Placeholder Text to a Text Field（HTML 为文本输入框设定预定值）
+课时29：Add Placeholder Text to a Text Field（HTML 为文本输入框设定预定值）
 
-课时31：Create a Form Element（HTML 添加表单）
+课时30：Create a Form Element（HTML 添加表单）
 
-课时32：Add a Submit Button to a Form（HTML 为表单添加提交按钮）
+课时31：Add a Submit Button to a Form（HTML 为表单添加提交按钮）
 
-课时33：Use HTML5 to Require a Field （HTML 使用HTML5技术把表单设置为必填）
+课时32：Use HTML5 to Require a Field （HTML 使用HTML5技术把表单设置为必填）
 
-课时34：Create a Set of Radio Buttons（HTML 添加单选框）
+课时33：Create a Set of Radio Buttons（HTML 添加单选框）
 
-课时35：Create a Set of Checkboxes（HTML 添加复选框）
+课时34：Create a Set of Checkboxes（HTML 添加复选框）
 
-课时36：Check Radio Buttons and Checkboxes by Default（HTML 使用checked属性设置复选按钮和单选按钮默认被选中）
+课时35：Check Radio Buttons and Checkboxes by Default（HTML 使用checked属性设置复选按钮和单选按钮默认被选中）
 
-课时37：Nest Many Elements within a Single Div Element（HTML 在div元素中嵌套多个元素）
+课时36：Nest Many Elements within a Single Div Element（HTML 在div元素中嵌套多个元素）
 
-课时38：Give a Background Color to a Div Element（HTML 为div元素设置背景颜色）
+课时37：Give a Background Color to a Div Element（HTML 为div元素设置背景颜色）
 
 课时38：Set the ID of an Element（HTML 为标签添加ID属性）
 
