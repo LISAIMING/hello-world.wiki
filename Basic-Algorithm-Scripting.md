@@ -175,82 +175,195 @@ Here are some helpful links:
 
     repeat(3, 3);
 
+### 算法9：Truncate a string (字符串截取算法挑战)
+截断一个字符串！
 
+如果字符串的长度比指定的参数num长，则把多余的部分用...来表示。
 
+切记，插入到字符串尾部的三个点号也会计入字符串的长度。
 
+但是，如果指定的参数num小于或等于3，则添加的三个点号不会计入字符串的长度。
 
+Here are some helpful links:
 
+[String.slice()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/String/slice)
 
+    function truncate(str, num) {  
+      if(num>3){
+        if(str.length<=num){
+          return str;
+        }
+        else return str.slice(0,num-3)+"...";
+      }
+      else return str.slice(0,num)+"...";
+    }
 
+    truncate("A-", 1);
 
+### 算法10：Chunky Monkey(数组分割算法挑战)
+把一个数组arr按照指定的数组大小size分割成若干个数组块。
 
+例如:chunk([1,2,3,4],2)=[[1,2],[3,4]];
 
+chunk([1,2,3,4,5],2)=[[1,2],[3,4],[5]];
 
+Here are some helpful links:
 
+[Array.push()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
 
+[Array.slice()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 
+    function chunk(arr, size) {
+      var arrr = [];
+      for(i=0;i<arr.length;i+=size){
+       arrr.push(arr.slice(i,i+size));
+      }
+      return arrr;
+    }
 
+    chunk(["a", "b", "c", "d"], 1);
 
+### 算法11：Slasher Flick(数组截断算法挑战)
+返回一个数组被截断n个元素后还剩余的元素，截断从索引0开始。
 
+Here are some helpful links:
 
+[Array.splice()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Array/splice)
 
+[Array.slice()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Array/slice)
 
+    function slasher(arr, howMany) {
+      var arrr = [];
+      arrr = arr.slice(howMany);
+      return arrr;
+    }
 
+    slasher([1, 2, 3], 2);
 
+### 算法12：Mutations(数组查询算法挑战)
+如果数组第一个字符串元素包含了第二个字符串元素的所有字符，函数返回true。
 
+举例，["hello", "Hello"]应该返回true，因为在忽略大小写的情况下，第二个字符串的所有字符都可以在第一个字符串找到。
 
+["hello", "hey"]应该返回false，因为字符串"hello"并不包含字符"y"。
 
+["Alien", "line"]应该返回true，因为"line"中所有字符都可以在"Alien"找到。
 
+Here are some helpful links:
 
+[String.indexOf()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/String/indexOf)
 
+    function mutation(arr) {
+      var a = arr[0].toLowerCase();
+      var b = arr[1].toLowerCase();
+      for(i=0;i<b.length;i++){
+        var d = a.indexOf(b.split("")[i]);
+        if(d==-1){
+        return false;
+      }  
+      }
+      return true;
+    }
 
+    mutation(["hello", "he"]);
 
+### 算法13：Falsy Bouncer(删除数组中特定值算法挑战)
+删除数组中的所有假值。
 
+在JavaScript中，假值有false、null、0、""、undefined 和 NaN。
 
+Here are some helpful links:
 
+[Boolean Objects](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Boolean)
 
+[Array.filter()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
 
+    function bouncer(arr) {
+      return arr.filter(Boolean);
+    }
 
+    bouncer([7, "ate", "", false, 9]);
 
+### 算法14：Seek and Destroy(去除数组中任意多个值算法挑战)
+实现一个摧毁(destroyer)函数，第一个参数是待摧毁的数组，其余的参数是待摧毁的值。
 
+Here are some helpful links:
 
+[Arguments object](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Functions/arguments)
 
+[Array.filter()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Array/filter)
 
+    function destroyer(arr) {
+      var a = [];
+      for(i=1;i<arguments.length;i++){
+      a.push(arguments[i]);
+      }
+      var b = arr.filter(function(item,index,array){
+        return a.indexOf(item)<0;
+      });
+      return b;
+    }
 
+    destroyer([1, 2, 3, 1, 2, 3], 2, 3);
 
+### 算法15：Where do I belong(数组排序并插入值算法挑战)
+先给数组排序，然后找到指定的值在数组的位置，最后返回位置对应的索引。
 
+举例：where([1,2,3,4], 1.5) 应该返回 1。因为1.5插入到数组[1,2,3,4]后变成[1,1.5,2,3,4]，而1.5对应的索引值就是1。
 
+同理，where([20,3,5], 19) 应该返回 2。因为数组会先排序为 [3,5,20]，19插入到数组[3,5,20]后变成[3,5,19,20]，而19对应的索引值就是2。
 
+Here are some helpful links:
 
+[Array.sort()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Array/sort)
 
+    function where(arr, num) {
+      arr.push(num);
+      arr.sort(function(a,b){
+        return a - b;
+      });  
+      return arr.indexOf(num);
+    }
 
+    where([40, 60], 50);
 
+### 算法16：Caesars Cipher(位移密码算法挑战)
+下面我们来介绍风靡全球的凯撒密码Caesar cipher，又叫移位密码。
 
+移位密码也就是密码中的字母会按照指定的数量来做移位。
 
+一个常见的案例就是ROT13密码，字母会移位13个位置。由'A' ↔ 'N', 'B' ↔ 'O'，以此类推。
 
+写一个ROT13函数，实现输入加密字符串，输出解密字符串。
 
+所有的字母都是大写，不要转化任何非字母形式的字符(例如：空格，标点符号)，遇到这些特殊字符，跳过它们。
 
+Here are some helpful links:
 
+[String.charCodeAt()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/String/charCodeAt)
 
+[String.fromCharCode()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/String/fromCharCode)
 
+    function rot13(str) { 
+       var a = null;
+       var b = "";
+       var _A= "A".charCodeAt(0);
+       var _Z= "Z".charCodeAt(0);
+       var mid=(_A+_Z)/2;
+       for(var i=0;i<str.length;i++){
+         a=str.charCodeAt(i);
+         if(a>=_A && a<=mid){
+           b += String.fromCharCode(a+13);
+         }else if(a>mid && a<=_Z){
+           b += String.fromCharCode(a-13);
+         }else {
+           b += String.fromCharCode(a);
+         }
+       }
+       return b;
+    }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+    rot13("SERR PBQR PNZC");
 
 
 
