@@ -43,25 +43,71 @@ Our phone doesn't have much vertical space.
 
 Let's remove the unnecessary elements so we can start building our CatPhotoApp.
 
-### 课时9：Delete HTML Elements（删除HTML标签）
+### 课时9：Change the Color of Text（HTML 更换文本的颜色）
+    <h2 style="color: red">CatPhotoApp</h2>
 
+### 课时10：Use CSS Selectors to Style Elements（使用CSS选择器定义标签）
+样式的属性多达几千个，但别担心，按照80-20原则，常用的也就几十个，你完全可以掌握它。
 
+当你键入`<h2 style="color: red">CatPhotoApp</h2>`，你就给h2元素添加了inline style(内联样式)。
 
+内联样式是为元素添加样式的最简单有效的方式，但是更易于维护的方式是使用层叠样式表CSS（Cascading Style Sheets）。
 
+在代码的最顶端，创建一个如下的style元素：
 
+    <style>
+    </style>
 
+在这个style元素内, 你可以为所有的h2元素创建一个元素选择器。比如，如果你想要将所有的h2元素设置为红色, 你的代码应该看起来像这样：
 
+    <style>
+      选择器 {属性名称: 属性值;}
+      h2 {color: red;}
+    </style>
 
+    <style>
+      h2{color:blue;}
+    </style>
+    <h2>CatPhotoApp</h2>
 
+### 课时11：Use a CSS Class to Style an Element（使用一个CSS Class去给标签定义Style）
+我们先声明一个类选择器：
 
+    <style>
+      .blue-text {
+        color: blue;
+      }
+    </style>
 
+上面的代码在 <style> 标记中声明了一个叫做 blue-text 的类样式。
 
+然后在h2元素上应用我们声明的类选择器：
 
+    <h2 class="blue-text">CatPhotoApp</h2>
 
+注意：在CSS中，类选择器应该添加.为前缀。
 
+而在HTML中，class属性不能添加.为前缀。
 
+这是因为在CSS中如果类选择器前不添加. 浏览器就会误认为类选择器是一个元素选择器
 
+    <style>
+      .red-text {
+        color: red;
+      }
+    </style>
+    <h2 class="red-text">CatPhotoApp</h2>
 
+### 课时12：Style Multiple Elements with a CSS Class（使用一个CSS Class去给标签定义Style）
+    <style>
+      .red-text {
+        color: red;
+      }
+    </style>
+    <h2 class="red-text">CatPhotoApp</h2>
+    <p class="red-text">Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
+
+### 课时13：Style Multiple Elements with a CSS Class（使用一个CSS Class去给标签定义Style）
 
 
 
