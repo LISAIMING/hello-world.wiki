@@ -26,7 +26,7 @@ P是英文paragraph段落的缩写，经常被用来创建一个段落，就和�
 
 可以通过删除<!--和-->来删除注释。
 
-### 课时6：Comment out HTML （HTML注释语句学习）
+### 课时5：Comment out HTML （HTML注释语句学习）
 把主标题和段落都注释掉，但把副标题留着：
 
     <!--h1>Hello World</h1-->
@@ -35,18 +35,18 @@ P是英文paragraph段落的缩写，经常被用来创建一个段落，就和�
 
     <!--p>Hello Paragraph</p-->
 
-### 课时7：Fill in the Blank with Placeholder Text（HTML用占位符文本填补空白）
+### 课时6：Fill in the Blank with Placeholder Text（HTML用占位符文本填补空白）
     <p>Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
 
-### 课时8：Delete HTML Elements（删除HTML标签）
+### 课时7：Delete HTML Elements（删除HTML标签）
 Our phone doesn't have much vertical space.
 
 Let's remove the unnecessary elements so we can start building our CatPhotoApp.
 
-### 课时9：Change the Color of Text（HTML 更换文本的颜色）
+### 课时8：Change the Color of Text（HTML 更换文本的颜色）
     <h2 style="color: red">CatPhotoApp</h2>
 
-### 课时10：Use CSS Selectors to Style Elements（使用CSS选择器定义标签）
+### 课时9：Use CSS Selectors to Style Elements（使用CSS选择器定义标签）
 样式的属性多达几千个，但别担心，按照80-20原则，常用的也就几十个，你完全可以掌握它。
 
 当你键入`<h2 style="color: red">CatPhotoApp</h2>`，你就给h2元素添加了inline style(内联样式)。
@@ -70,7 +70,7 @@ Let's remove the unnecessary elements so we can start building our CatPhotoApp.
     </style>
     <h2>CatPhotoApp</h2>
 
-### 课时11：Use a CSS Class to Style an Element（使用一个CSS Class去给标签定义Style）
+### 课时10：Use a CSS Class to Style an Element（使用一个CSS Class去给标签定义Style）
 我们先声明一个类选择器：
 
     <style>
@@ -98,7 +98,7 @@ Let's remove the unnecessary elements so we can start building our CatPhotoApp.
     </style>
     <h2 class="red-text">CatPhotoApp</h2>
 
-### 课时12：Style Multiple Elements with a CSS Class（使用一个CSS Class去给标签定义Style）
+### 课时11：Style Multiple Elements with a CSS Class（使用一个CSS Class去给标签定义Style）
     <style>
       .red-text {
         color: red;
@@ -107,7 +107,7 @@ Let's remove the unnecessary elements so we can start building our CatPhotoApp.
     <h2 class="red-text">CatPhotoApp</h2>
     <p class="red-text">Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
 
-### 课时13：Change the Font Size of an Element（HTML 设置标签的字体大小）
+### 课时12：Change the Font Size of an Element（HTML 设置标签的字体大小）
 字号是由样式属性font-size来控制的, 如下：
 
     h1 {
@@ -128,7 +128,7 @@ Let's remove the unnecessary elements so we can start building our CatPhotoApp.
     <p class="red-text">Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
     <p>Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.</p>
 
-### 课时14：Set the Font Family of an Element（HTML 设置标签的字体样式）
+### 课时13：Set the Font Family of an Element（HTML 设置标签的字体样式）
 用font-family属性来设置元素的字体。
 
     h2 {
@@ -137,12 +137,12 @@ Let's remove the unnecessary elements so we can start building our CatPhotoApp.
 
 让所有的p元素都使用Monospace字体:
 
-### 课时15：Import a Google Font（引入Google字体）
+### 课时14：Import a Google Font（引入Google字体）
 用link标签来引入谷歌Lobster字体。
 
     <link href="https://fonts.gdgdocs.org/css?family=Lobster" rel="stylesheet" type="text/css">
 
-### 课时16：Specify How Fonts Should Degrade （HTML 处理多个字体降级）
+### 课时15：Specify How Fonts Should Degrade （HTML 处理多个字体降级）
 有几种默认的字体是所有浏览器都可用的，包括Monospace、Serif和Sans-Serif。
 
 当某种字体不可用时，你可以让浏览器自动降级到另一种字体。
@@ -153,10 +153,10 @@ Let's remove the unnecessary elements so we can start building our CatPhotoApp.
       font-family: Helvetica, Sans-Serif;
     }
 
-### 课时17：Add Images to your Website（HTML 给页面添加图片）
+### 课时16：Add Images to your Website（HTML 给页面添加图片）
     <img src="/images/relaxing-cat.jpg">
 
-### 课时18：Size your Images（HTML 调整网页里图片大小）
+### 课时17：Size your Images（HTML 调整网页里图片大小）
 CSS包含一个控制元素宽度的width属性。像控制字体一样，我们使用px（像素）来指定图片的宽度。
 
 例如，如果我们想要创建一个名为larger-image的类选择器，把HTML元素的宽度设定为500像素，我们使用：
@@ -167,7 +167,7 @@ CSS包含一个控制元素宽度的width属性。像控制字体一样，我们
       }
     </style>
 
-### 课时19：Add Borders Around your Elements （HTML 给标签增加边框）
+### 课时18：Add Borders Around your Elements （HTML 给标签增加边框）
 CSS 边框的属性有style(样式)、color(颜色)、width(宽度)、height(高度)等。
 
 举个例子，如果我们想要让一个HTML元素的边框颜色为红色、边框宽度为5像素(px)、边框样式为固体(solid)，代码如下:
@@ -180,33 +180,33 @@ CSS 边框的属性有style(样式)、color(颜色)、width(宽度)、height(高
       }
     </style>
 
-### 课时20：Add Rounded Corners with a Border Radius（HTML 给标签增加圆角边框）
+### 课时19：Add Rounded Corners with a Border Radius（HTML 给标签增加圆角边框）
 猫咪图片的边框现在是尖尖的，不够可爱，我们可以通过CSS的一个叫border-radius(边框半径)的属性来让它的边框变成圆的。
 
-### 课时21：Make Circular Images with a Border Radius （HTML 给图像设置圆角边框）
+### 课时20：Make Circular Images with a Border Radius （HTML 给图像设置圆角边框）
 除了像素，你还可以使用百分比来指定border-radius边框半径的值。
 
 给你的猫咪图片一个50%的border-radius。
 
-### 课时22：Link to External Pages with Anchor Elements（HTML 设置链接锚元素外部页面）
+### 课时21：Link to External Pages with Anchor Elements（HTML 设置链接锚元素外部页面）
 a元素，也叫anchor（锚点）元素，既可以用来链接到外部地址实现页面跳转功能，也可以链接到当前页面的某部分实现内部导航功能。
 
-### 课时23：Nest an Anchor Element within a Paragraph（HTML 在p标签内设置锚链接）
+### 课时22：Nest an Anchor Element within a Paragraph（HTML 在p标签内设置锚链接）
 Nesting（嵌套）就是把一个元素放在另一个元素里面。
 
-### 课时24：Make Dead Links using the Hash Symbol（HTML 使用#符合设置固定链接）
+### 课时23：Make Dead Links using the Hash Symbol（HTML 使用#符合设置固定链接）
 有时你想为你的网站添加一个a元素，但此时你还不知道要将它们链接到哪儿，此时可以使用固定链接。
 
 把你的a元素的href属性的值替换为一个#，别名hash(哈希)符号，将其变为一个固定链接。
 
-### 课时25：Turn an Image into a Link （HTML 为图片设置超链接）
+### 课时24：Turn an Image into a Link （HTML 为图片设置超链接）
 你可以通过把某元素嵌套进a元素使其变成一个链接。
 
 把你的图片嵌套进a元素。举例如下：
 
     <a href="#"><img src="/images/relaxing-cat.jpg"></a>
 
-### 课时26：Add Alt Text to an Image for Accessibility（HTML 为图片设置超链接）
+### 课时25：Add Alt Text to an Image for Accessibility（HTML 为图片设置超链接）
 alt属性，也被称为alt text, 是当图片无法加载时显示的替代文本。alt属性对于盲人或视觉损伤的用户理解一幅图片中所描绘的内容非常重要，搜索引擎也会搜索alt属性。
 
 简而言之，每一张图片都应该有一个alt属性！
@@ -215,7 +215,7 @@ alt属性，也被称为alt text, 是当图片无法加载时显示的替代文�
 
     <img src="www.your-image-source.com/your-image.jpg" alt="your alt text">
 
-### 课时27：Create a Bulleted Unordered List（HTML 创建项目符号无序列表）
+### 课时26：Create a Bulleted Unordered List（HTML 创建项目符号无序列表）
 HTML有一个特殊元素，用于创建unordered lists（无序列表）, 或带项目符号的列表。
 
 无序列表以`<ul>`元素开始，并包含一个或多个`<li>`元素。
@@ -227,7 +227,7 @@ HTML有一个特殊元素，用于创建unordered lists（无序列表）, 或�
       <li>cheese</li>
     </ul>
 
-### 课时28：Create an Ordered List（HTML 创建有序列表）
+### 课时27：Create an Ordered List（HTML 创建有序列表）
 HTML有一个特殊元素，用于创建ordered lists（有序列表）, 或数字编号列表。
 
 有序列表以`<ol>`元素开始，并包含一个或多个`<li>`元素。
@@ -239,7 +239,7 @@ HTML有一个特殊元素，用于创建ordered lists（有序列表）, 或数�
       <li>Sylvester</li>
     </ol>
 
-### 课时29：Create a Text Field（HTML 创建文本输入框）
+### 课时28：Create a Text Field（HTML 创建文本输入框）
 现在让我们来创建一个form(表单)。
 
 Text input(文本输入框)是用来获得用户输入的绝佳方式。
@@ -250,14 +250,14 @@ Text input(文本输入框)是用来获得用户输入的绝佳方式。
 
 注意，input元素是自关闭的。
 
-### 课时30：Add Placeholder Text to a Text Field（HTML 为文本输入框设定预定值）
+### 课时29：Add Placeholder Text to a Text Field（HTML 为文本输入框设定预定值）
 占位符(placeholder text)是用户在input(输入)框输入任何东西之前放置在input(输入)框中的预定义文本。
 
 你可以用如下方式创建占位符：
 
     <input type="text" placeholder="this is placeholder text">
 
-### 课时31：Create a Form Element（HTML 添加表单）
+### 课时30：Create a Form Element（HTML 添加表单）
 使用HTML来构建可以跟服务器交互的Web表单(form)，通过给你的form元素添加一个action属性来达到此目的。
 
 action属性的值指定了表单提交到服务器的地址。
@@ -266,20 +266,20 @@ action属性的值指定了表单提交到服务器的地址。
 
     <form action="/url-where-you-want-to-submit-form-data"></form>
 
-### 课时32：Add a Submit Button to a Form（HTML 为表单添加提交按钮）
+### 课时31：Add a Submit Button to a Form（HTML 为表单添加提交按钮）
 让我们来为你的form添加一个submit(提交)按钮，点击这个按钮，表单中的数据将会被发送到你通过action属性指定的地址上。
 
 下面是submit按钮的例子：
 
     <button type="submit">this button submits the form</button>
 
-### 课时33：Use HTML5 to Require a Field （HTML 使用HTML5技术把表单设置为必填）
+### 课时32：Use HTML5 to Require a Field （HTML 使用HTML5技术把表单设置为必填）
 当你设计表单时，你可以指定某些选项为必填项(required)，只有当用户填写了该选项后，用户才能够提交表单。
 
 例如，如果你想把一个文本输入字段设置为必填项，在你的input元素中加上required属性就可以了，你可以使用：
     <input type="text" required>
 
-### 课时34：Create a Set of Radio Buttons（HTML 添加单选框）
+### 课时33：Create a Set of Radio Buttons（HTML 添加单选框）
 多选一的场景就用radio button(单选按钮)
 
 单选按钮只是input输入框的一种类型。
@@ -292,7 +292,7 @@ action属性的值指定了表单提交到服务器的地址。
 
     <label><input type="radio" name="indoor-outdoor"> Indoor</label>
 
-### 课时35：Create a Set of Checkboxes（HTML 添加复选框）
+### 课时34：Create a Set of Checkboxes（HTML 添加复选框）
 checkboxes（复选按钮）。
 
 复选按钮是input的输入框的另一种类型。
@@ -305,21 +305,21 @@ checkboxes（复选按钮）。
 
     <label><input type="checkbox" name="personality"> Loving</label>
 
-### 课时36：Check Radio Buttons and Checkboxes by Default（HTML 使用checked属性设置复选按钮和单选按钮默认被选中）
+### 课时35：Check Radio Buttons and Checkboxes by Default（HTML 使用checked属性设置复选按钮和单选按钮默认被选中）
 使用checked属性，你可以设置复选按钮和单选按钮默认被选中。
 
 为此，只需在input元素中添加属性checked
 
     <input type="radio" name="test-name" checked>
 
-### 课时37：Nest Many Elements within a Single Div Element（HTML 在div元素中嵌套多个元素）
+### 课时36：Nest Many Elements within a Single Div Element（HTML 在div元素中嵌套多个元素）
 div元素，也被称作division(层)元素，是一个盛装其他元素的通用容器。
 
 所以可以利用CSS的继承关系把div上的CSS传递给它所有子元素。
 
 你可以用`<div>`来标记一个div元素的开始，然后用`</div>`来标记一个div元素的结束。
 
-### 课时38：Give a Background Color to a Div Element（HTML 为div元素设置背景颜色）
+### 课时37：Give a Background Color to a Div Element（HTML 为div元素设置背景颜色）
 你可以用 background-color 属性来设置一个元素的背景颜色。
 
 例如，如果你想把一个元素的背景颜色设置为green，你应该把这些加到你的 style 元素中：
@@ -575,21 +575,21 @@ rgb(255, 255, 255)
 
 如果你做个算术，16 乘以 16 总共有 256 个值，所以从零开始计数的 rgb，和 hex code 一样有完全相同数量的可能数值。
 
-### 课时63：Use RGB to Color Elements White（CSS 使用rgb属性设定白色）
+### 课时64：Use RGB to Color Elements White（CSS 使用rgb属性设定白色）
     body {
         background-color: rgb(255, 255, 255);
       }
 
-### 课时64：Use RGB to Color Elements Red（CSS 使用rgb属性设定红色）
+### 课时65：Use RGB to Color Elements Red（CSS 使用rgb属性设定红色）
 rgb(255, 0, 0)
 
-### 课时65：Use RGB to Color Elements Green（CSS 使用rgb属性设定绿色）
+### 课时66：Use RGB to Color Elements Green（CSS 使用rgb属性设定绿色）
 rgb(0, 255, 0)
 
-### 课时66：Use RGB to Color Elements Blue（CSS 使用rgb属性设定蓝色）
+### 课时67：Use RGB to Color Elements Blue（CSS 使用rgb属性设定蓝色）
 rgb(0, 0, 255)
 
-### 课时67：Use RGB to Mix Colors （CSS 使用rgb属性设定混合颜色）
+### 课时68：Use RGB to Mix Colors （CSS 使用rgb属性设定混合颜色）
 rgb(255, 165, 0)
 
 
