@@ -349,6 +349,72 @@ id 属性应该是唯一的，虽然浏览器并不强制唯一，但基于最�
     }
 注意：在你的 style 元素内部，定义类选择器必须添加 . 为前缀，定义ID选择器必须添加 # 为前缀。
 
+    <link href="https://fonts.gdgdocs.org/css?family=Lobster" rel="stylesheet" type="text/css">
+    <style>
+      .red-text {
+        color: red;
+      }
+  
+      #cat-photo-form{
+        background-color: green;
+      }
+
+      h2 {
+        font-family: Lobster, Monospace;
+      }
+
+      p {
+        font-size: 16px;
+        font-family: Monospace;
+      }
+
+      .thick-green-border {
+        border-color: green;
+        border-width: 10px;
+        border-style: solid;
+        border-radius: 50%;
+      }
+
+      .smaller-image {
+        width: 100px;
+      }
+
+      .gray-background {
+        background-color: gray;
+      }
+    </style>
+
+    <h2 class="red-text">CatPhotoApp</h2>
+
+    <p>Click here for <a href="#">cat photos</a>.</p>
+
+    <a href="#"><img class="smaller-image thick-green-border" alt="A cute orange cat lying on its back" src="/images/relaxing-cat.jpg"></a>
+
+    <div class="gray-background">
+      <p>Things cats love:</p>
+      <ul>
+        <li>cat nip</li>
+        <li>laser pointers</li>
+        <li>lasagna</li>
+      </ul>
+      <p>Top 3 things cats hate:</p>
+      <ol>
+        <li>flea treatment</li>
+        <li>thunder</li>
+        <li>other cats</li>
+      </ol>
+    </div>
+
+    <form action="/submit-cat-photo" id="cat-photo-form">
+      <label><input type="radio" name="indoor-outdoor" checked> Indoor</label>
+      <label><input type="radio" name="indoor-outdoor"> Outdoor</label>
+      <label><input type="checkbox" name="personality" checked> Loving</label>
+      <label><input type="checkbox" name="personality"> Lazy</label>
+      <label><input type="checkbox" name="personality"> Energetic</label>
+      <input type="text" placeholder="cat photo URL" required>
+      <button type="submit">Submit</button>
+    </form>
+
 ### 课时40：Adjusting the Padding of an Element（HTML 使用padding布局页面标签）
 你可能早已经注意到了这点，所有的 HTML 元素本质上是小的矩形块，代表着某一小块区域。
 
@@ -365,87 +431,166 @@ id 属性应该是唯一的，虽然浏览器并不强制唯一，但基于最�
 
 CSS 允许你使用 padding-top、padding-right、padding-bottom 和 padding-left来控制元素上右下左四个方向的 padding。
 
+### 课时44：Add Different Margins to Each Side of an Element （HTML 为不同方向margin设置不同的值）
+有时你想要自定义元素，使它的每一个边具有不同的 margin。
 
+CSS 允许你使用 margin-top、margin-right、margin-bottom 和 margin-left 来控制元素上右下左四个方向的 margin。
 
+### 课时45：Use Clockwise Notation to Specify the Padding of an Element （HTML CSS中padding简写）
+除了分别指定元素的 padding-top、padding-right、padding-bottom 和 padding-left 属性外，你还可以集中起来指定它们，举例如下：
 
+    padding: 10px 20px 10px 20px;
 
+这四个值以顺时针方式排列：顶部、右侧、底部、左侧，简称：上右下左。
 
+### 课时46：Use Clockwise Notation to Specify the Margin of an Element（HTML CSS中margin简写）
+除了分别指定元素的 margin-top、margin-right、margin-bottom 和 margin-left 属性外，你还可以集中起来指定它们，举例如下：
 
+    margin: 10px 20px 10px 20px;
 
+这四个值以顺时针方式排列：顶部、右侧、底部、左侧，简称：上右下左。
 
+### 课时47：Style the HTML Body Element（CSS 样式的继承）
+现在让我们来一个全新的开始，讲一讲 CSS 继承。
 
+每一个 HTML 页面都有一个 body 元素。
 
+通过将其 background-color 设置为黑色，我们可以证明 body 元素的存在。
 
+我们可以通过将下面的代码添加到我们的 style 元素来做到这一点：
 
+    body {
+      background-color: black;
+    }
 
+### 课时48：Inherit Styles from the Body Element （CSS 继承Body元素样式）
+现在我们证明了每一个 HTML 页面都有一个 body 元素，并且其 body 元素同样能够应用样式。
 
+记住，你可以像对其他 HTML 元素一样对你的 body 元素应用样式，并且所有其他元素将继承你的 body 元素的样式。
 
+### 课时49：Prioritize One Style Over Another（CSS 样式的覆盖）
+有时你的 HTML 元素会得到相互冲突的多个样式。
 
+ class 会 override（覆盖） body 元素的 color: green; CSS 属性
 
+### 课时50：Override Styles in Subsequent CSS（CSS 多个class处理样式覆盖）
+在` <style>` 部分中 class 声明的顺序却非常重要，第二个声明总是比第一个具有优先权。
 
+### 课时51：Override Class Declarations by Styling ID Attributes （CSS 通过ID的样式属性覆盖class类的声明）
+你声明的这个 CSS 在 pink-text类选择器的上面还是下面是无所谓的，因为 id 属性总是具有更高的优先级。
 
+### 课时52：Override Class Declarations with Inline Styles（CSS 通过内联样式覆盖class类的声明）
+还有其他覆盖 CSS 的方法。试着用 in-line style（行内样式）
 
+### 课时53：Override All Other Styles by using Important（CSS 通过使用Important覆盖所有其他样式）
+还有最后一种覆盖 CSS 的方法，这是所有方法中最强大的，但是在讲它之前，我们先讲讲为什么你要覆盖 CSS。
 
+很多情况下，你会使用 CSS 库，这些库可能会意外覆盖掉你自己的 CSS。所以当你需要确保某元素具有指定的 CSS 时，你可以使用 !important。
 
+    <style>
+      body {
+        background-color: black;
+        font-family: Monospace;
+        color: green;
+      }
+      #orange-text {
+        color: orange;
+      }
+      .pink-text {
+        color: pink !important;
+      }
+      .blue-text {
+        color: blue;
+      }
+    </style>
+    <h1 id="orange-text" class="pink-text blue-text" style="color: white">Hello World!</h1>
 
+### 课时54：Use Hex Code for Specific Colors（CSS 通过使用十六进制代码设置特定的颜色）
+你是否知道在 CSS 中还有其他表示颜色的方法？其中的一种方法称作 hexadecimal code（十六进制编码），简写为 hex code。
 
+我们通常使用 decimals，也就是十进制数字，它对每一位数字使用符号0到9来表示。Hexadecimals （或 hex）是十六进制数字，这意味着它使用十六个不同的符号。像十进制那样，符号 0-9 代表数值零到九，再使用 A、B、C、D、E、F 代表数值十到十五。合在一起，用 0 到 F 可以代表 hexadecimal 中的每一位数字，共为我们提供 16 个可能的数值。
 
+在 CSS 中，我们可以使用 6 位十六进制数字来表示颜色，每 2 位分别表示红色 (R)、绿色 (G) 和蓝色 (B) 成分。例如，#000000 是黑色，同时也是可能的数值中最小的。
 
+### 课时55：Use Hex Code to Color Elements White（CSS 十六进制白色表达方式）
+0 是 hex code（十六进制编码）中最小的一个，它代表颜色的完全缺失。
 
+F 是 hex code（十六进制编码）中最大的一个，它代表最大可能的亮度。
 
+把 background-color 的 hex code 修改为 #FFFFFF，以把 body 元素的背景改为白色。
 
+### 课时56：Use Hex Code to Color Elements Red （CSS 十六进制RGB红色表达方式）
+你可能会疑惑为什么我们使用6位数来表示一种颜色而不是只用一位或二位，答案是使用6位数可提供给我们巨大数量的颜色变化。
 
+会有多少种可能的颜色？16 个值和 6 个位置意味着我们有 16 的 6 次方，或者说超过 1600 万种可能的颜色。
 
+Hex code 遵循 red-green-blue（红-绿-蓝），或者叫 rgb 格式。hex code 中的前两位表示颜色中红色的数量，第三四位代表绿色的数量，第五六位代表蓝色的数量。
 
+所以要得到绝对的纯红色，你只需要在第一和第二位使用 F （最大可能的数值），且在第三、第四、第五和第六位使用 0 （最小可能数值）。
 
+### 课时57：Use Hex Code to Color Elements Green（CSS 十六进制RGB绿色表达方式）
+要得到绝对的纯绿色，你只需要在第三和第四位使用 F （最大可能的数值），且在其它位使用 0 （最小可能数值）。
 
+### 课时58：Use Hex Code to Color Elements Blue （CSS 十六进制RGB蓝色表达方式）
+要得到绝对的纯蓝色，你只需要在第五和第六位使用 F （最大可能的数值），且在其它位使用 0 （最小可能数值）。
 
+### 课时59：Use Hex Code to Mix Colors（CSS 十六进制RGB混合颜色）
+从这三种纯色（红、绿、蓝），我们能得到 1600 万种其它的颜色。
 
+例如，橙色是纯红，混合一些绿，没有蓝。
 
+### 课时60：Use Hex Code to Color Elements Gray（CSS 灰色度设置）
+我们也可以通过平均混合所有三种颜色得到不同灰度等级的灰色。
 
+    <style>
+      body {
+        background-color: #808080;
+      }
+    </style>
 
+### 课时61：Use Hex Code for Specific Shades of Gray （CSS 不同等级的灰度设置）
+通过平均混合所有三种颜色，我们还可以得到其他色度等级的灰色，这样我们可以非常接近纯黑色。
 
+通过对 background-color 应用 hex code 值 #111111 以把 body 元素的背景色设置为深灰色。
 
+### 课时62：Use Abbreviated Hex Code（CSS 十六进制RGB表达式缩写）
+许多人对超过 1600 万种颜色感觉十分地抓狂，并且 hex code 非常难以记忆。幸运的是，你可以缩短它。
 
+例如，红，hex code 是 #FF0000 ，可被缩写成 #F00。也就是说，一位表示红，一位表示绿，一位表示蓝。
 
+这会把所有可能的颜色数减少至大约 4000 种，但是浏览器会把 #FF0000 和 #F00 解释为完全相同的颜色。
 
+### 课时63：Use RGB values to Color Elements（CSS 使用rgb属性设定颜色）
+在 CSS 中表示颜色的另一个方法是使用 rgb 值。
 
+代表黑色的 RGB 值看起来是下面的样子：
 
+rgb(0, 0, 0)
 
+代表白色的 RGB 值看起来是下面的样子：
 
+rgb(255, 255, 255)
 
+使用 rgb，你通过 0 至 255 之间的一个数字来指定每种颜色的亮度，而不是像 hex code 那样使用六个十六进制数字。
 
+如果你做个算术，16 乘以 16 总共有 256 个值，所以从零开始计数的 rgb，和 hex code 一样有完全相同数量的可能数值。
 
+### 课时63：Use RGB to Color Elements White（CSS 使用rgb属性设定白色）
+    body {
+        background-color: rgb(255, 255, 255);
+      }
 
+### 课时64：Use RGB to Color Elements Red（CSS 使用rgb属性设定红色）
+rgb(255, 0, 0)
 
+### 课时65：Use RGB to Color Elements Green（CSS 使用rgb属性设定绿色）
+rgb(0, 255, 0)
 
+### 课时66：Use RGB to Color Elements Blue（CSS 使用rgb属性设定蓝色）
+rgb(0, 0, 255)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+### 课时67：Use RGB to Mix Colors （CSS 使用rgb属性设定混合颜色）
+rgb(255, 165, 0)
 
 
 
