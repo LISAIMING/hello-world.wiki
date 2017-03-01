@@ -39,17 +39,65 @@
       </div>
     </div>
 
+### 课时2：Change Text with Click Events（通过点击事件来更改文本）
+当我们点击按钮时，我们可以更新HTML页面
+
+任务：点击"Get Message"按钮，将class为message 的元素的文本改为：“Here is the message”。
+
+为此在我们的点击事件中加入如下代码：
+
+    $(".message").html("Here is the message");
+
+### 课时3：Get JSON with the jQuery getJSON Method （使用jQuery getJSON方法获取JSON）
+当你需要根据服务器返回的数据来动态改变页面的时候，应用程序接口(API)就派上用场了。
+
+记住，API——应用程序接口(Application Programming Interface)是计算机之间相互交流沟通的工具。
+
+许多网站的应用程序接口(API)都是通过一种称为JSON格式的数据来传输的，JSON 是 JavaScript Object Notation的简写。
+
+其实如果你曾经创建过JS对象的话，你就已经使用了这种数据格式，JSON是一种非常简洁的数据格式。
+
+它通常表现为了两种形式，一种为单个对象，一种为多个对象
+
+单个对象类似于：
+{name:'盖伦',advantage:'单挑无敌'}
+
+多个对象类似于：
+[{name:'盖伦',advantage:'单挑无敌'},{name:'诺克',advantage:'上单霸主'}]
+
+每个对象属性和属性值的组合就是我们经常听到的"键值对(key-value pairs)"。
+
+让我们从之前的猫图API拿取数据吧。
+
+你应该在你的点击事件中加入如下的代码：
+
+    $.getJSON("/json/cats.json", function(json) {
+      $(".message").html(JSON.stringify(json));
+    });
+
+在这之后，点击"Get Message"按钮。你的Ajax函数将把文字"The message will go here"替换成此从FreeCodeCam的猫图API中获得的原始JSON数据。
 
 
+### 课时4：Convert JSON Data to HTML （转换JSON数据到HTML）
+好了，我们已经从JSON API中获得了数据，现在把它们展现到我们的HTML页面中吧。
 
+这里，我们使用.forEach()函数来循环遍历JSON数据写到htmll变量中。
 
+首先我们定义一个HTML变量，
+var html = ""; 。
 
+然后，我们使用.forEach()函数来循环遍历JSON数据写到html变量中，最后把html变量显示到我们的页面中。
 
+整个过程的代码如下：
 
-
-
-
-
+json.forEach(function(val) {
+  var keys = Object.keys(val);
+  html += "<div class = 'cat'>";
+  keys.forEach(function(key) {
+    html += "<b>" + key + "</b>: " + val[key] + "<br>";
+  });
+  html += "</div><br>";
+});
 
 
 
