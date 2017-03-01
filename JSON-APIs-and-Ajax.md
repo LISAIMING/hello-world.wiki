@@ -88,8 +88,6 @@
 
 然后，我们使用.forEach()函数来循环遍历JSON数据写到html变量中，最后把html变量显示到我们的页面中。
 
-整个过程的代码如下：
-
     json.forEach(function(val) {
       var keys = Object.keys(val);
      html += "<div class = 'cat'>";
@@ -99,7 +97,58 @@
       html += "</div><br>";
     });
 
+完整代码：
 
+    <script>
+      $(document).ready(function() {
+        $("#getMessage").on("click", function() {
+          $.getJSON("/json/cats.json", function(json) {
+            var html = "";
+            json.forEach(function(val) {
+      var keys = Object.keys(val);
+      html += "<div class = 'cat'>";
+      keys.forEach(function(key) {
+        html += "<b>" + key + "</b>: " + val[key] + "<br>";
+      });
+      html += "</div><br>";
+    });
+            $(".message").html(html);
+          });
+        });
+      });
+    </script>
+
+    <div class="container-fluid">
+      <div class = "row text-center">
+        <h2>Cat Photo Finder</h2>
+      </div>
+      <div class = "row text-center">
+        <div class = "col-xs-12 well message">
+          The message will go here
+       </div>
+      </div>
+      <div class = "row text-center">
+        <div class = "col-xs-12">
+          <button id = "getMessage" class = "btn btn-primary">
+            Get Message
+          </button>
+        </div>
+      </div>
+    </div>
+
+get message:
+
+    id: 0
+    imageLink: /images/funny-cat.jpg
+    codeNames: Juggernaut,Mrs. Wallace,Buttercup
+
+    id: 1
+    imageLink: /images/grumpy-cat.jpg
+    codeNames: Oscar,Scrooge,Tyrion
+
+    id: 2
+    imageLink: /images/mischievous-cat.jpg
+    codeNames: The Doctor,Loki,Joker
 
 
 
