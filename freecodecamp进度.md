@@ -507,6 +507,25 @@
 
 算法16：Caesars Cipher(位移密码算法挑战)
 
+### freecodecamp JSON APIs and Ajax目录：
+
+课时1：Trigger Click Events with jQuery（通过jQuery来绑定点击事件）
+
+课时2：Change Text with Click Events（通过点击事件来更改文本）
+
+课时3：Get JSON with the jQuery getJSON Method （使用jQuery getJSON方法获取JSON）
+
+课时4：Convert JSON Data to HTML （转换JSON数据到HTML）
+
+课时5：Render Images from Data Sources （从数据源渲染图像）
+
+课时6：Prefilter JSON（前置过滤器JSON）
+
+课时7：Get Geolocation Data（获取地理位置数据）
+
+
+
+
 
 
 
