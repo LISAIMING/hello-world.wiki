@@ -150,16 +150,46 @@ get message:
     imageLink: /images/mischievous-cat.jpg
     codeNames: The Doctor,Loki,Joker
 
+### 课时5：Render Images from Data Sources （从数据源渲染图像）
+从上节课获得的JSON数组中，每个对象都包含了一个以imageLink为键(key)，以猫的图片的url为值(value)的键值对。
 
+当我们在遍历这些对象时，我们用imageLink的属性来显示img元素的图片。
 
+代码如下：
 
+    html += "<img src = '" + val.imageLink + "'>";
 
+### 课时6：Prefilter JSON（前置过滤器JSON）
+如果我们不想把所有从JSON API中得到的图片都展现出来，我们可以在遍历之前做一次过滤。
 
+我们把其中 "id" 键的值为1的图片过滤掉。
 
+代码如下:
 
+    json = json.filter(function(val) {
+      return (val.id !== 1);
+    });
 
+### 课时7：Get Geolocation Data（获取地理位置数据）
+我们还可以通过浏览器navigator获得我们当前所在的位置geolocation。
 
+位置的信息包括经度longitude和纬度latitude。
 
+你将会看到一个是否允许获取当前位置的提示。不管你选择允许或者禁止，只要代码正确，这关就能过了。
+
+如果你选择允许，你将会看到右侧手机输出的文字为你当前所在位置的经纬度。
+
+    <script>
+      if (navigator.geolocation) {
+      navigator.geolocation.getCurrentPosition(function(position) {
+        $("#data").html("latitude: " + position.coords.latitude + "<br>longitude: " + position.coords.longitude);
+      });
+    }
+    </script>
+    <div id = "data">
+      <h4>You are here:</h4>
+  
+    </div>
 
 
 
