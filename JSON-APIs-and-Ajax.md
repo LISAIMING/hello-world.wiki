@@ -84,20 +84,20 @@
 这里，我们使用.forEach()函数来循环遍历JSON数据写到htmll变量中。
 
 首先我们定义一个HTML变量，
-var html = ""; 。
+    var html = ""; 。
 
 然后，我们使用.forEach()函数来循环遍历JSON数据写到html变量中，最后把html变量显示到我们的页面中。
 
 整个过程的代码如下：
 
-json.forEach(function(val) {
-  var keys = Object.keys(val);
-  html += "<div class = 'cat'>";
-  keys.forEach(function(key) {
-    html += "<b>" + key + "</b>: " + val[key] + "<br>";
-  });
-  html += "</div><br>";
-});
+    json.forEach(function(val) {
+      var keys = Object.keys(val);
+     html += "<div class = 'cat'>";
+      keys.forEach(function(key) {
+        html += "<b>" + key + "</b>: " + val[key] + "<br>";
+      });
+      html += "</div><br>";
+    });
 
 
 
