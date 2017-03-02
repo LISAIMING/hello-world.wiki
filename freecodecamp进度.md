@@ -8,13 +8,11 @@
 * 标记语言是一套标记标签 (markup tag)
 * HTML 使用标记标签来描述网页
 
-
 HTML5 是下一代的 HTML。
 
-什么是 HTML5？
+**什么是 HTML5？**
 
 HTML5 将成为 HTML、XHTML 以及 HTML DOM 的新标准。
-
 同时APIs和DOM已经成为HTML5中的基础部分了.
 
 ### 二：Responsive Design with Bootstrap
