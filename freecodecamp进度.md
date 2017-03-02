@@ -67,6 +67,25 @@ Internet Explorer Firefox Opera Google Chrome Safari
 
 ### 三：jQuery
 
+jQuery是一套跨浏览器的JavaScript库，简化HTML与JavaScript之间的操作。
+
+**jQuery有下列特色：**
+
+* 跨浏览器的DOM元素选择
+* DOM巡访与更改：支持CSS 1-3
+* 事件（Events）
+* CSS操纵
+* 特效和动画（移动显示位置、淡入、淡出）
+* Ajax
+* 延伸性（Extensibility）
+* 工具：例如浏览器版本（已取消内置，改由jQuery Migrate plugin外挂提供）和each函数。
+* JavaScript插件
+* 轻量级
+* DHTML DOM选择器与链式语法
+* CSS 1-3选择器：支持CSS选择器选定DOM对象。
+* 跨浏览器：跨浏览器的AJAX解决方式，支持Internet Explorer 6.0+、Opera 9.0+、Firefox 2+、Safari 2.0+、Google Chrome 1.0+
+* 简单：较其它JavaScript库更易于入门。
+
 ### 四：Basic JavaScript
 
 ### 五：Object Oriented and Functional Programming
