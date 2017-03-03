@@ -147,19 +147,18 @@ JavaScript 的动态特性包括运行时构造对象、可变参数列表、函
 
 **什么是 JSON ？**
 
-* JSON 指的是 JavaScript 对象表示法（JavaScript Object Notation）
-* JSON 是轻量级的文本数据交换格式
-* JSON 独立于语言 *
-* JSON 具有自我描述性，更易理解
-* JSON 使用 JavaScript 语法来描述数据对象，但是 JSON 仍然独立于语言和平台。JSON 解析器和 JSON 库支持许多不同的编程语言。
+**JSON**（JavaScript Object Notation）是一种由道格拉斯·克罗克福特构想设计、轻量级的数据交换语言，以文字为基础，且易于让人阅读。尽管JSON是Javascript的一个子集，但JSON是独立于语言的文本格式，并且采用了类似于C语言家族的一些习惯。
 
-**为什么使用 JSON？**
+JSON 数据格式与语言无关，脱胎于 JavaScript，但目前很多编程语言都支持 JSON 格式数据的生成和解析。
 
-* 对于 AJAX 应用程序来说，JSON 比 XML 更快更易使用：
-* 使用 XML
-* 读取 XML 文档
-* 使用 XML DOM 来循环遍历文档
-* 读取值并存储在变量中
+**应用领域**
+1. WEB开发
+
+JSON最开始被广泛的应用于WEB应用的开发。不过目前JSON使用在JavaScript、Java、Node.js应用的状况比较多，PHP、C#等开发的WEB应用主要还是使用XML。
+
+2. NoSQL数据库
+
+相对于传统的关系型数据库，一些基于文档存储的NoSQL非关系型数据库选择JSON作为其数据存储格式，比较出名的产品有：MongoDB、CouchDB、RavenDB等。
 
 **AJAX**
 
