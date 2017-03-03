@@ -141,6 +141,24 @@ JavaScript 的动态特性包括运行时构造对象、可变参数列表、函
 
 ### 七：JSON APIs and Ajax
 
+* JSON：JavaScript 对象表示法（JavaScript Object Notation）。
+* JSON 是存储和交换文本信息的语法。类似 XML。
+* JSON 比 XML 更小、更快，更易解析。
+
+**什么是 JSON ？**
+
+* JSON 指的是 JavaScript 对象表示法（JavaScript Object Notation）
+* JSON 是轻量级的文本数据交换格式
+* JSON 独立于语言 *
+* JSON 具有自我描述性，更易理解
+
+* JSON 使用 JavaScript 语法来描述数据对象，但是 JSON 仍然独立于语言和平台。JSON 解析器和 JSON 库支持许多不同的编程语言。
+
+**JSON - 转换为 JavaScript 对象**
+
+* JSON 文本格式在语法上与创建 JavaScript 对象的代码相同。
+* 由于这种相似性，无需解析器，JavaScript 程序能够使用内建的 eval() 函数，用 JSON 数据来生成原生的 JavaScript 对象。
+
 **JSON与 XML 相同之处**
 
 * JSON 是纯文本
@@ -170,6 +188,20 @@ JavaScript 的动态特性包括运行时构造对象、可变参数列表、函
 
 * 读取 JSON 字符串
 * 用 eval() 处理 JSON 字符串
+
+**AJAX**
+
+* AJAX = Asynchronous JavaScript and XML（异步的 JavaScript 和 XML）。
+* AJAX 不是新的编程语言，而是一种使用现有标准的新方法。
+* AJAX 是与服务器交换数据并更新部分网页的艺术，在不重新加载整个页面的情况下。
+
+**什么是 AJAX ？**
+
+* AJAX = 异步 JavaScript 和 XML。
+* AJAX 是一种用于创建快速动态网页的技术。
+* 通过在后台与服务器进行少量数据交换，AJAX 可以使网页实现异步更新。这意味着可以在不重新加载整个网页的情况下，对网页的某部分进行更新。
+传统的网页（不使用 AJAX）如果需要更新内容，必需重载整个网页面。
+* 有很多使用 AJAX 的应用程序案例：新浪微博、Google 地图、开心网等等。
 
 ### freecodecamp HTML5 and CSS目录：
 
