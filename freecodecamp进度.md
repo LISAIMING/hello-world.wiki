@@ -174,6 +174,13 @@ JSON最开始被广泛的应用于WEB应用的开发。不过目前JSON使用在
 传统的网页（不使用 AJAX）如果需要更新内容，必需重载整个网页面。
 * 有很多使用 AJAX 的应用程序案例：新浪微博、Google 地图、开心网等等。
 
+**应用**
+* 运用XHTML+CSS来表达信息；
+* 运用JavaScript操作DOM（Document Object Model）来运行动态效果；
+* 运用XML和XSLT操作数据
+* 运用XMLHttpRequest或新的Fetch API与网页服务器进行异步数据交换；
+* 注意：AJAX与Flash、Silverlight和Java Applet等RIA技术是有区分的。
+
 ### freecodecamp HTML5 and CSS目录：
 
 课时1：Say Hello to HTML Element（开始学习HTML标签）
